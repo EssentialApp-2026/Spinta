@@ -1,34 +1,34 @@
 {
   "versione": 1,
-  "settimana": "2026-W48",
-  "dal": "2026-11-22",
-  "al": "2026-11-29",
-  "scritto": "2026-11-21",
-  "voto_fino_a": "2026-11-25",
-  "regalo": "2026-11-27",
+  "settimana": "2026-W49",
+  "dal": "2026-11-29",
+  "al": "2026-12-06",
+  "scritto": "2026-11-28",
+  "voto_fino_a": "2026-12-02",
+  "regalo": "2026-12-04",
   "idee": {
-    "A": "Timer per i compiti",
-    "B": "Documenti in scadenza",
-    "C": "Chi paga il caffè"
+    "A": "La tombola con la smorfia",
+    "B": "Quanto manca a…",
+    "C": "Cambia lo spazzolino"
   },
   "idee_id": {
-    "A": "compiti-pomodoro",
-    "B": "documenti",
-    "C": "caffe-turno"
+    "A": "tombola",
+    "B": "quanto-manca",
+    "C": "spazzolino-filtri"
   },
-  "nota": "Settimana preparata da Spinta in automatico (automatico/settimana.py): domenica Piazza Quattro Giornate e tre idee; lunedì, martedì e mercoledì uno sketch per idea (si capisce anche senza conoscere Gennarino), mercoledì sera chiude il voto, giovedì il risultato, venerdì il regalo, sabato si smonta la bancarella. Risultato e regalo sono pronti per tutte e tre le idee; se nessuno vota c'è «Niente voti, niente app».",
+  "nota": "Settimana preparata da Spinta in automatico (automatico/settimana.py): domenica Piazza Matteotti e tre idee; lunedì, martedì e mercoledì uno sketch per idea (si capisce anche senza conoscere Gennarino), mercoledì sera chiude il voto, giovedì il risultato, venerdì il regalo, sabato si smonta la bancarella. Risultato e regalo sono pronti per tutte e tre le idee; se nessuno vota c'è «Niente voti, niente app».",
   "telefoni": {
     "A": {
-      "nome": "Compiti",
-      "emoji": "📚"
+      "nome": "Tombola",
+      "emoji": "🎄"
     },
     "B": {
-      "nome": "Documenti",
-      "emoji": "🪪"
+      "nome": "Manca",
+      "emoji": "⏳"
     },
     "C": {
-      "nome": "Caffè",
-      "emoji": "☕"
+      "nome": "Cambio",
+      "emoji": "🪥"
     }
   },
   "puntate": [
@@ -37,31 +37,31 @@
       "tipo": "idee",
       "giorno": "domenica",
       "titolo": "Piazza nuova, tre idee nuove",
-      "data": "2026-11-22",
+      "data": "2026-11-29",
       "copione": [
         "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
-        "Uè guagliù, il bancariello si è spostato in Piazza Quattro Giornate!",
-        "A: Timer per i compiti.",
-        "B: Documenti in scadenza.",
-        "C: Chi paga il caffè.",
+        "Uè guagliù, il bancariello si è spostato in Piazza Matteotti!",
+        "A: La tombola con la smorfia.",
+        "B: Quanto manca a….",
+        "C: Cambia lo spazzolino.",
         "Scrivete la lettera nei commenti, fino a mercoledì sera.",
         "Venerdì la più votata è sul banco, gratis."
       ],
-      "apertura": "piazza-2026-W48.mp4",
+      "apertura": "piazza-2026-W49.mp4",
       "aperturaFrasi": 2
     },
     {
       "id": "sketch-A",
       "tipo": "libera",
       "giorno": "lunedì",
-      "titolo": "Sketch: i compiti che non finiscono mai",
-      "variante": "storia",
+      "titolo": "Sketch: la tombola di Natale",
+      "variante": "pov",
       "idea": "A",
       "copione": [
-        "Mamma mia, tre ore sul libro e una pagina sola!",
-        "E i compiti: quanto ci mettono i vostri figli?",
-        "Ho l'app per voi: «Timer per i compiti», l'idea A.",
-        "Venticinque minuti di studio e cinque di pausa: vi suono io.",
+        "POV: a Natale chi tiene il tabellone della tombola?",
+        "E la tombola: chi chiama i numeri a casa vostra?",
+        "Ho l'app per voi: «La tombola con la smorfia», l'idea A.",
+        "Toccate e vi chiamo i numeri con la smorfia napoletana.",
         "Scrivete A nei commenti: si vota fino a mercoledì sera!"
       ]
     },
@@ -69,14 +69,14 @@
       "id": "sketch-B",
       "tipo": "libera",
       "giorno": "martedì",
-      "titolo": "Sketch: la carta d'identità scaduta",
-      "variante": "pov",
+      "titolo": "Sketch: i giorni che non passano",
+      "variante": "storia",
       "idea": "B",
       "copione": [
-        "POV: all'aeroporto con la carta d'identità scaduta!",
-        "E i documenti: sapete quando scade la patente?",
-        "Ho l'app per voi: «Documenti in scadenza», l'idea B.",
-        "Segnate i documenti e vi avviso prima che scadano.",
+        "Mamma mia, conto i giorni alle vacanze sulle dita!",
+        "E le vacanze: quanti giorni mancano?",
+        "Ho l'app per voi: «Quanto manca a…», l'idea B.",
+        "Segnate il giorno che aspettate e vi dico quanto manca.",
         "Scrivete B nei commenti: si vota fino a domani sera!"
       ]
     },
@@ -84,14 +84,14 @@
       "id": "sketch-C",
       "tipo": "libera",
       "giorno": "mercoledì",
-      "titolo": "Sketch: il caffè da pagare",
-      "variante": "storia",
+      "titolo": "Sketch: lo spazzolino vecchio",
+      "variante": "pov",
       "idea": "C",
       "copione": [
-        "Mamma mia, al bar si litiga sempre su chi paga il caffè!",
-        "E al bar coi colleghi: chi paga il caffè oggi?",
-        "Ho l'app per voi: «Chi paga il caffè», l'idea C.",
-        "Scrivete i colleghi e vi dico a chi tocca offrire oggi.",
+        "POV: lo spazzolino ha le setole come una scopa!",
+        "E lo spazzolino: quand'è che l'avete cambiato?",
+        "Ho l'app per voi: «Cambia lo spazzolino», l'idea C.",
+        "Segnate ogni quanto va cambiato e vi avviso io.",
         "Scrivete C nei commenti, oppure A o B: il voto chiude stasera!"
       ]
     },
@@ -102,13 +102,13 @@
       "titolo": "Risultato del voto",
       "vince": "A",
       "copione": [
-        "Ha vinto la A: i compiti si fanno senza perdere tempo!",
+        "Ha vinto la A: la tombola si gioca anche senza tabellone!",
         "Uè guagliù, ho contato i voti e avete scelto voi.",
-        "Ha vinto la A: Timer per i compiti.",
-        "Venticinque minuti di studio e cinque di pausa: vi suono io.",
+        "Ha vinto la A: La tombola con la smorfia.",
+        "Toccate e vi chiamo i numeri con la smorfia napoletana.",
         "Da oggi ci lavoro, giorno e notte.",
         "Venerdì è sul banco, gratis per tutti.",
-        "Qual era la materia che odiavate? Ditemelo nei commenti!"
+        "Qual è il vostro numero fortunato? Ditemelo nei commenti!"
       ]
     },
     {
@@ -118,13 +118,13 @@
       "titolo": "Risultato del voto",
       "vince": "B",
       "copione": [
-        "Ha vinto la B: i documenti non scadono più a sorpresa!",
+        "Ha vinto la B: sapete sempre quanto manca!",
         "Uè guagliù, ho contato i voti e avete scelto voi.",
-        "Ha vinto la B: Documenti in scadenza.",
-        "Segnate i documenti e vi avviso prima che scadano.",
+        "Ha vinto la B: Quanto manca a….",
+        "Segnate il giorno che aspettate e vi dico quanto manca.",
         "Da oggi ci lavoro, giorno e notte.",
         "Venerdì è sul banco, gratis per tutti.",
-        "Quale documento vi è scaduto nel momento peggiore? Ditemelo nei commenti!"
+        "Voi cosa state aspettando? Ditemelo nei commenti!"
       ]
     },
     {
@@ -134,13 +134,13 @@
       "titolo": "Risultato del voto",
       "vince": "C",
       "copione": [
-        "Ha vinto la C: al bar si sa chi paga!",
+        "Ha vinto la C: le cose si cambiano al momento giusto!",
         "Uè guagliù, ho contato i voti e avete scelto voi.",
-        "Ha vinto la C: Chi paga il caffè.",
-        "Scrivete i colleghi e vi dico a chi tocca offrire oggi.",
+        "Ha vinto la C: Cambia lo spazzolino.",
+        "Segnate ogni quanto va cambiato e vi avviso io.",
         "Da oggi ci lavoro, giorno e notte.",
         "Venerdì è sul banco, gratis per tutti.",
-        "Il caffè come lo prendete? Ditemelo nei commenti!"
+        "Cosa vi scordate sempre di cambiare? Ditemelo nei commenti!"
       ]
     },
     {
@@ -164,12 +164,12 @@
       "titolo": "Il regalo è sul banco",
       "vince": "A",
       "copione": [
-        "I compiti hanno il loro timer!",
-        "Venticinque minuti di studio, poi la pausa.",
-        "Vi suono io quando si cambia.",
-        "Uè guagliù, è il regalo del venerdì: Timer per i compiti.",
+        "La tombola è servita!",
+        "Toccate e vi chiamo i numeri.",
+        "Per ogni numero vi dico la smorfia.",
+        "Uè guagliù, è il regalo del venerdì: La tombola con la smorfia.",
         "Gratis, senza registrazione: link nel profilo.",
-        "Mandatela a chi studia col telefono in mano!"
+        "Mandatela a chi a Natale vince sempre la tombola!"
       ]
     },
     {
@@ -179,12 +179,12 @@
       "titolo": "Il regalo è sul banco",
       "vince": "B",
       "copione": [
-        "I documenti li controllo io!",
-        "Segnate carta d'identità, patente e passaporto.",
-        "Vi avviso un mese prima.",
-        "Uè guagliù, è il regalo del venerdì: Documenti in scadenza.",
+        "Si contano i giorni!",
+        "Segnate il giorno che aspettate.",
+        "Ogni mattina vi dico quanto manca.",
+        "Uè guagliù, è il regalo del venerdì: Quanto manca a….",
         "Gratis, senza registrazione: link nel profilo.",
-        "Mandatela a chi parte sempre col documento scaduto!"
+        "Mandatela a chi conta i giorni alle vacanze!"
       ]
     },
     {
@@ -194,12 +194,12 @@
       "titolo": "Il regalo è sul banco",
       "vince": "C",
       "copione": [
-        "Il caffè ha i suoi turni!",
-        "Scrivete chi prende il caffè con voi.",
-        "Ogni giorno vi dico chi offre.",
-        "Uè guagliù, è il regalo del venerdì: Chi paga il caffè.",
+        "Le cose di casa si cambiano in tempo!",
+        "Spazzolino, filtri, lenzuola: dite ogni quanto.",
+        "Vi avviso quando tocca.",
+        "Uè guagliù, è il regalo del venerdì: Cambia lo spazzolino.",
         "Gratis, senza registrazione: link nel profilo.",
-        "Mandatela al collega che non paga mai!"
+        "Mandatela a chi ha lo spazzolino di due anni fa!"
       ]
     },
     {
@@ -211,12 +211,12 @@
         "Sabato si smonta: domani cambio piazza!",
         "Uè guagliù, chiudo la tenda e piego il banco.",
         "Arrotolo le lampadine e metto tutto nel carretto.",
-        "Saluto Piazza Quattro Giornate: grazie per questa settimana!",
+        "Saluto Piazza Matteotti: grazie per questa settimana!",
         "Dove vado domani? Non ve lo dico ancora.",
         "Domani piazza nuova e tre idee nuove da votare.",
         "Secondo voi dove mi sposto? Scrivetelo nei commenti!"
       ]
     }
   ],
-  "piazza": "Piazza Quattro Giornate"
+  "piazza": "Piazza Matteotti"
 }

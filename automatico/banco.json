@@ -245,6 +245,55 @@
    ],
    "conteggio": "2026-11-26T05:10+01:00",
    "vince": "nessuno"
+  },
+  {
+   "settimana": "2026-W49",
+   "dal": "2026-11-29T00:00:00+01:00",
+   "chiude": "2026-12-02T23:59:00+01:00",
+   "uscita": "2026-12-04T19:00:00+01:00",
+   "piazza": "Piazza Matteotti",
+   "regali": {
+    "A": {
+     "id": "tombola",
+     "nome": "La tombola con la smorfia",
+     "emoji": "🎄",
+     "descrizione": "Il tabellone della tombola sul telefono: tocchi e ti chiamo i numeri da 1 a 90, senza ripetere, con la smorfia napoletana. Funziona anche senza internet.",
+     "link": "../Spinta/regali/2026-W49/tombola/"
+    },
+    "B": {
+     "id": "quanto-manca",
+     "nome": "Quanto manca a…",
+     "emoji": "⏳",
+     "descrizione": "Segni il giorno che aspetti, le vacanze, un compleanno, Natale, e ti dico quanti giorni mancano. In cima quello più vicino.",
+     "link": "../Spinta/regali/2026-W49/quanto-manca/"
+    },
+    "C": {
+     "id": "spazzolino-filtri",
+     "nome": "Cambia lo spazzolino",
+     "emoji": "🪥",
+     "descrizione": "Spazzolino, lenzuola, filtro della cappa, panno dei piatti: segni ogni quanto si cambiano e ti dico cosa tocca oggi, col promemoria nel calendario.",
+     "link": "../Spinta/regali/2026-W49/spazzolino-filtri/"
+    }
+   },
+   "opzioni": [
+    {
+     "lettera": "A",
+     "idea": "La tombola con la smorfia",
+     "voti": 0
+    },
+    {
+     "lettera": "B",
+     "idea": "Quanto manca a…",
+     "voti": 0
+    },
+    {
+     "lettera": "C",
+     "idea": "Cambia lo spazzolino",
+     "voti": 0
+    }
+   ],
+   "conteggio": "",
+   "vince": ""
   }
  ]
 }

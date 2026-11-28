@@ -1,0 +1,639 @@
+{
+ "settimana": "2026-W49",
+ "vivacita": 0.6,
+ "cfg": 0.5,
+ "riferimento": "mako-w43s-1 (prova «vivace» scelta da Sam, 25 ottobre)",
+ "battute": [
+  {
+   "file": "m01.mp3",
+   "testo": "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.746,
+   "sentito": "Tre fastidi di tutti i giorni, tre app, quale vi regalo?",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m02.mp3",
+   "testo": "Uè guagliù, il bancariello si è spostato in Piazza Matteotti!",
+   "fonte": "copia",
+   "capito": 0.9,
+   "somiglia": 0.783,
+   "sentito": "Qua, Guagliù, il bancariello si è spostato in Piazza Matteotti.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m03.mp3",
+   "testo": "A: La tombola con la smorfia.",
+   "fonte": "copia",
+   "capito": 0.83,
+   "somiglia": 0.779,
+   "sentito": "Ah, la tombola con la smorfia.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m04.mp3",
+   "testo": "B: Quanto manca a….",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.672,
+   "sentito": "B. Quanto manca A.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m05.mp3",
+   "testo": "C: Cambia lo spazzolino.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.714,
+   "sentito": "Ci cambia lo spazzolino.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m06.mp3",
+   "testo": "Scrivete la lettera nei commenti, fino a mercoledì sera.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.767,
+   "sentito": "Scrivete la lettera nei commenti fino a mercoledì sera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m07.mp3",
+   "testo": "Venerdì la più votata è sul banco, gratis.",
+   "fonte": "copia",
+   "capito": 0.88,
+   "somiglia": 0.818,
+   "sentito": "Venedi la più votata è sul banco, gratis!",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m08.mp3",
+   "testo": "POV: a Natale chi tiene il tabellone della tombola?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.787,
+   "sentito": "Pov, a Natale chi tiene il tabellone della tombola?",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m09.mp3",
+   "testo": "E la tombola: chi chiama i numeri a casa vostra?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.789,
+   "sentito": "E la tombola, chi chiama i numeri a casa vostra?",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m10.mp3",
+   "testo": "Ho l'app per voi: «La tombola con la smorfia», l'idea A.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.808,
+   "sentito": "Ho l'app per voi, la tombola con la smorfia, l'idea A.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m11.mp3",
+   "testo": "Toccate e vi chiamo i numeri con la smorfia napoletana.",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.798,
+   "sentito": "Toccate e vi chiamo i numeri con la smostia napolitana.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m12.mp3",
+   "testo": "Scrivete A nei commenti: si vota fino a mercoledì sera!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.744,
+   "sentito": "Scrivete a nei commenti, si vota fino a mercoledì sera.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m13.mp3",
+   "testo": "Mamma mia, conto i giorni alle vacanze sulle dita!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.771,
+   "sentito": "Mamma mia, conto i giorni alle vacanze sulle dita.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m14.mp3",
+   "testo": "E le vacanze: quanti giorni mancano?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.774,
+   "sentito": "E le vacanze quanti giorni mancano?",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m15.mp3",
+   "testo": "Ho l'app per voi: «Quanto manca a…», l'idea B.",
+   "fonte": "copia",
+   "capito": 0.95,
+   "somiglia": 0.812,
+   "sentito": "Ho l'app per voi quanto manca l'idea B.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m16.mp3",
+   "testo": "Segnate il giorno che aspettate e vi dico quanto manca.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.805,
+   "sentito": "Segnate il giorno che aspettate e vi dico quanto manca.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m17.mp3",
+   "testo": "Scrivete B nei commenti: si vota fino a domani sera!",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.777,
+   "sentito": "Scrivete bene i commenti, si vota fino a domani sera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m18.mp3",
+   "testo": "POV: lo spazzolino ha le setole come una scopa!",
+   "fonte": "copia",
+   "capito": 0.71,
+   "somiglia": 0.788,
+   "sentito": "Pov, lo spazzurino alle setole come una scopa.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m19.mp3",
+   "testo": "E lo spazzolino: quand'è che l'avete cambiato?",
+   "fonte": "copia",
+   "capito": 0.89,
+   "somiglia": 0.76,
+   "sentito": "e lo spazzolino quando è che l'avete cambiato.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m20.mp3",
+   "testo": "Ho l'app per voi: «Cambia lo spazzolino», l'idea C.",
+   "fonte": "copia",
+   "capito": 0.91,
+   "somiglia": 0.78,
+   "sentito": "O l'app per voi cambia lo spazzolino, l'idea C.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m21.mp3",
+   "testo": "Segnate ogni quanto va cambiato e vi avviso io.",
+   "fonte": "copia",
+   "capito": 0.89,
+   "somiglia": 0.754,
+   "sentito": "Segnate ogni quanto va cambiato e vi abiso io.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m22.mp3",
+   "testo": "Scrivete C nei commenti, oppure A o B: il voto chiude stasera!",
+   "fonte": "copia",
+   "capito": 0.87,
+   "somiglia": 0.787,
+   "sentito": "Scriveteci nei commenti oppure a O B il voto chiude stasera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m23.mp3",
+   "testo": "Ha vinto la A: la tombola si gioca anche senza tabellone!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.825,
+   "sentito": "Ha vinto la A, la tombola si gioca anche senza tabellone.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m24.mp3",
+   "testo": "Uè guagliù, ho contato i voti e avete scelto voi.",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.721,
+   "sentito": "Qua, Guayou, ho contato i voti e avete scelto voi.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m25.mp3",
+   "testo": "Ha vinto la A: La tombola con la smorfia.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.777,
+   "sentito": "Ha vinto la A, la tombola con la smorfia.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m26.mp3",
+   "testo": "Da oggi ci lavoro, giorno e notte.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.762,
+   "sentito": "Da oggi ci lavoro giorno e notte.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m27.mp3",
+   "testo": "Venerdì è sul banco, gratis per tutti.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.693,
+   "sentito": "Venerdì è sul banco, gratis per tutti!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m28.mp3",
+   "testo": "Qual è il vostro numero fortunato? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.771,
+   "sentito": "Qual è il vostro numero fortunato? Dite me lo nei commenti.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m29.mp3",
+   "testo": "Ha vinto la B: sapete sempre quanto manca!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.792,
+   "sentito": "Ha vinto la B, sapete sempre quanto manca.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m30.mp3",
+   "testo": "Ha vinto la B: Quanto manca a….",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.797,
+   "sentito": "Ha vinto la B quanto manca A.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m31.mp3",
+   "testo": "Voi cosa state aspettando? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.763,
+   "sentito": "Voi cosa state aspettando? Ditemelo nei commenti!",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m32.mp3",
+   "testo": "Ha vinto la C: le cose si cambiano al momento giusto!",
+   "fonte": "copia",
+   "capito": 0.91,
+   "somiglia": 0.777,
+   "sentito": "A vinto la C, le cose si cambiano al momento giusto.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m33.mp3",
+   "testo": "Ha vinto la C: Cambia lo spazzolino.",
+   "fonte": "copia",
+   "capito": 0.86,
+   "somiglia": 0.709,
+   "sentito": "A vinto la C cambia lo spazzolino.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m34.mp3",
+   "testo": "Cosa vi scordate sempre di cambiare? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.789,
+   "sentito": "Cosa vi scordate sempre di cambiare? Ditemelo nei commenti!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m35.mp3",
+   "testo": "Zero voti: questa volta niente app.",
+   "fonte": "copia",
+   "capito": 0.83,
+   "somiglia": 0.748,
+   "sentito": "Zero voti, questa volta niente appina.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m36.mp3",
+   "testo": "Uè guagliù, ho letto tutti i commenti.",
+   "fonte": "copia",
+   "capito": 0.71,
+   "somiglia": 0.755,
+   "sentito": "Weh, guaiù! Ho letto tutti i commenti!",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m37.mp3",
+   "testo": "Ma nessuno ha scritto A, B o C.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.706,
+   "sentito": "Ma nessuno ha scritto A, B o C.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m38.mp3",
+   "testo": "Mi dispiace: venerdì niente regalo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.784,
+   "sentito": "Mi dispiace venerdì niente regalo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m39.mp3",
+   "testo": "Domenica torno con tre idee nuove.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.753,
+   "sentito": "Domenica torno con tre idee nuove.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m40.mp3",
+   "testo": "Basta una lettera nei commenti e decidete voi!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.786,
+   "sentito": "Basta una lettera nei commenti e decidete voi!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m41.mp3",
+   "testo": "La tombola è servita!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.797,
+   "sentito": "La tombola è servita.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m42.mp3",
+   "testo": "Toccate e vi chiamo i numeri.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.722,
+   "sentito": "Toccate e vi chiamo i numeri.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m43.mp3",
+   "testo": "Per ogni numero vi dico la smorfia.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.72,
+   "sentito": "Per ogni numero, vi dico la smorfia.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m44.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: La tombola con la smorfia.",
+   "fonte": "copia",
+   "capito": 0.75,
+   "somiglia": 0.787,
+   "sentito": "Qua, Guayou, è il regalo del venerdì, la tombola con la smofia.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m45.mp3",
+   "testo": "Gratis, senza registrazione: link nel profilo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.814,
+   "sentito": "Gratis, senza registrazione, link nel profilo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m46.mp3",
+   "testo": "Mandatela a chi a Natale vince sempre la tombola!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.8,
+   "sentito": "Mandatela a chi a Natale vince sempre la tombola.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m47.mp3",
+   "testo": "Si contano i giorni!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.682,
+   "sentito": "Si contano i giorni.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m48.mp3",
+   "testo": "Segnate il giorno che aspettate.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.787,
+   "sentito": "Segnate il giorno che aspettate.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m49.mp3",
+   "testo": "Ogni mattina vi dico quanto manca.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.771,
+   "sentito": "Ogni mattina vi dico quanto manca.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m50.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Quanto manca a….",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.819,
+   "sentito": "Qua, Guayou, è il regalo del venerdì, quanto manca A!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m51.mp3",
+   "testo": "Mandatela a chi conta i giorni alle vacanze!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.789,
+   "sentito": "Mandatela a chi conta i giorni alle vacanze.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m52.mp3",
+   "testo": "Le cose di casa si cambiano in tempo!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.78,
+   "sentito": "Le cose di casa si cambiano in tempo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m53.mp3",
+   "testo": "Spazzolino, filtri, lenzuola: dite ogni quanto.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.788,
+   "sentito": "Spazzolino, filtri, lenzuola, dite ogni quanto.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m54.mp3",
+   "testo": "Vi avviso quando tocca.",
+   "fonte": "copia",
+   "capito": 0.75,
+   "somiglia": 0.698,
+   "sentito": "di avviso quando tocca.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m55.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Cambia lo spazzolino.",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.787,
+   "sentito": "Weh, Guayou, è il regalo del venerdì, cambia lo spazzolino.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m56.mp3",
+   "testo": "Mandatela a chi ha lo spazzolino di due anni fa!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.805,
+   "sentito": "Mandatela a chi ha lo spazzolino di due anni fa.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m57.mp3",
+   "testo": "Sabato si smonta: domani cambio piazza!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.8,
+   "sentito": "Sabato si smonta, domani cambio piazza.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m58.mp3",
+   "testo": "Uè guagliù, chiudo la tenda e piego il banco.",
+   "fonte": "copia",
+   "capito": 0.78,
+   "somiglia": 0.769,
+   "sentito": "Weh, Guayu, chiudo la tenda e piego il banco.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m59.mp3",
+   "testo": "Arrotolo le lampadine e metto tutto nel carretto.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.723,
+   "sentito": "Arrotolo le lampadine e metto tutto nel carretto.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m60.mp3",
+   "testo": "Saluto Piazza Matteotti: grazie per questa settimana!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.781,
+   "sentito": "Saluto Piazza Matteotti, grazie per questa settimana.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m61.mp3",
+   "testo": "Dove vado domani? Non ve lo dico ancora.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.794,
+   "sentito": "Dove vado domani? Non ve lo dico ancora!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m62.mp3",
+   "testo": "Domani piazza nuova e tre idee nuove da votare.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.787,
+   "sentito": "Domani, piazza nuova e tre idee nuove da votare.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m63.mp3",
+   "testo": "Secondo voi dove mi sposto? Scrivetelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.751,
+   "sentito": "Secondo voi dove mi sposto, scrivetelo nei commenti.",
+   "seme": 1,
+   "ripulita": true
+  }
+ ],
+ "ultimo": 63
+}
