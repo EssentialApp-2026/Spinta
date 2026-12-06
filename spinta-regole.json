@@ -1,7 +1,7 @@
 {
-  "version": "2026.10.26",
-  "aggiornato": "26 ottobre 2026",
-  "prossimoAggiornamento": "lunedì 2 novembre",
+  "version": "2026.11.30",
+  "aggiornato": "30 novembre 2026",
+  "prossimoAggiornamento": "lunedì 7 dicembre",
   "durata": {
     "min": 10,
     "ideale": [
@@ -67,135 +67,122 @@
     ]
   },
   "segnali": [
-    "Tempo di visione e percentuale di visione completa (secondo le analisi i video che vanno meglio superano circa il 70%)",
-    "Rewatch e condivisioni: secondo Hootsuite sono tra i segnali più forti insieme al tempo di visione",
-    "Commenti (anche vocali e con foto) e nuovi follower dal video",
-    "Salvataggi",
-    "Testo a schermo, parole dette e caption: aiutano TikTok a capire l'argomento e a mostrarlo nella ricerca",
-    "Like e hashtag (in media segnali di peso medio-basso)"
+    "Tempo di visione e percentuale di visione completa: secondo Hootsuite (17 novembre 2026) sono tra i segnali più forti; in media i video che vanno meglio superano circa il 70%",
+    "Rewatch e condivisioni: secondo le analisi pesano quanto il tempo di visione",
+    "Commenti, nuovi follower dal video e salvataggi (segnali forti secondo Hootsuite)",
+    "Ricerca: testo a schermo, parole dette, caption e parole chiave aiutano TikTok a capire l'argomento e a mostrarlo nei risultati",
+    "Varietà: secondo le analisi TikTok spezza le sequenze di contenuti troppo simili, quindi alternare format aiuta",
+    "Like e hashtag: in media segnali di peso medio",
+    "Lingua, posizione e tipo di dispositivo: in media segnali deboli"
   ],
   "novita": [
-    "Secondo Hootsuite (agg. 14 ottobre 2026) i video da 1-3 minuti ricevono più distribuzione solo se la visione completa resta alta: un video da 15 s visto tutto batte uno da 60 s visto a metà.",
-    "La ricerca conta sempre di più: dì l'argomento a voce nei primi secondi, scrivilo a schermo e usa le stesse parole chiave nella caption.",
-    "Secondo le analisi caption, voce e testo a schermo pesano quanto o più degli hashtag: usa da 1 a 5 hashtag specifici della tua nicchia, niente #fyp o #viral.",
-    "Le analisi indicano che TikTok limita i contenuti troppo ripetitivi di fila: alterna format e argomenti dentro la tua nicchia.",
-    "Nuovo su iOS: si può ripubblicare un singolo commento («Repost this comment»); scrivi commenti e risposte che valga la pena condividere.",
-    "Nei commenti puoi creare sondaggi e ricevere risposte vocali o con foto: invita il pubblico a votare o a rispondere con la voce.",
-    "Halloween è sabato 31: pubblica i contenuti a tema entro venerdì, poi passa ai temi di novembre.",
-    "Secondo TikTok (dati USA) i post #holidayshopping sono cresciuti del 263% a settembre: se vendi qualcosa, prepara già ora i contenuti per Black Friday e Natale.",
-    "TikTok dice di dare più visibilità alle LIVE in vista del Black Friday: se hai un negozio, programma una diretta per rispondere alle domande.",
-    "TikTok sta investendo nelle mini-serie verticali (accordo con Made By Us Studios del 14 ottobre): le storie a episodi con un forte aggancio iniziale sono un format da provare.",
-    "L'audio originale (la tua voce) resta una scelta sicura; i suoni di tendenza aiutano soprattutto se li usi presto, e molti non sono disponibili per gli account business.",
-    "Rispondi ai commenti per 30 minuti dopo la pubblicazione e pubblica con regolarità (3-5 video curati a settimana)."
+    "Secondo Hootsuite (17 novembre 2026) la lunghezza non penalizza se le persone guardano fino in fondo: un video corto visto tutto vale più di uno lungo visto a metà.",
+    "La ricerca conta sempre di più: dì l'argomento a voce nei primi secondi, scrivilo a schermo e ripeti le stesse parole chiave nella caption.",
+    "Secondo Metricool i creator possono aggiungere o bloccare le parole chiave che TikTok assegna ai loro video: controllale dopo la pubblicazione, senza riempire la caption di parole a caso.",
+    "Secondo Metricool i riassunti con l'AI nella ricerca pescano dai video con caption chiare e informazioni ordinate: spiega cosa mostri in una frase semplice.",
+    "Secondo Hootsuite caroselli di foto e post immagine vengono consigliati insieme ai video: prova un carosello in cui ogni foto aggiunge un dettaglio alla storia.",
+    "Hashtag: Hootsuite suggerisce un mix piccolo (1-2 di comunità, 2-3 di nicchia, eventualmente 1 tuo) ed evita di riempire la caption di tag scollegati; niente #fyp o #viral.",
+    "Le analisi indicano che TikTok limita le sequenze di contenuti troppo uguali: alterna format e argomenti dentro la tua nicchia.",
+    "Nuovo (Social Media Today, 22 novembre): i creator idonei possono attivare il rilevamento del proprio volto per trovare e segnalare video che usano la loro immagine senza permesso.",
+    "TikTok ha aperto un controllo pubblico dei contenuti generati con la sua AI: se usi voci o immagini AI, metti sempre l'etichetta.",
+    "Commenti vocali (fino a 60 secondi) e sondaggi nei commenti (fino a 5 opzioni) secondo Metricool: chiedi al pubblico di votare o di rispondere a voce.",
+    "Dicembre è il mese delle feste: prepara già ora i contenuti su regali, ricette e riepiloghi dell'anno, e pubblicali prima dei giorni di punta.",
+    "Rispondi ai commenti nei primi 30 minuti e pubblica con regolarità: Hootsuite ricorda che la costanza conta quanto l'orario."
   ],
   "tendenze": {
-    "settimana": "19 – 25 ottobre 2026",
+    "settimana": "23 – 29 novembre 2026",
     "format": [
       {
-        "nome": "Sfilata del costume (Ramalama)",
-        "come": "Inquadra i piedi dal basso, cammina verso la telecamera e svela il costume di Halloween alla fine, a tempo con la musica."
+        "nome": "«Time»: allora e adesso",
+        "come": "Metti una tua foto di quando eri piccolo sulla prima parte del brano e passa a una foto di oggi quando il testo parla dell'invecchiare; funziona anche con coppie, animali e luoghi rifotografati nello stesso punto."
       },
       {
-        "nome": "«I just wanna be ok»",
-        "come": "Balli sorridendo mentre il testo a schermo racconta un piccolo disastro o una frustrazione quotidiana: la battuta la fa il testo."
+        "nome": "Brain stacking",
+        "come": "Mostra una sequenza di attività senza schermo (lettura, diario, cruciverba, maglia) in biblioteca o al bar, con un timer a schermo per ogni attività: è la risposta al «brain rot»."
       },
       {
-        "nome": "«Orecchio attivato»",
-        "come": "Fai finta di non ascoltare; appena qualcuno nomina l'argomento della tua nicchia ti giri di scatto (spiega la situazione con il testo a schermo)."
+        "nome": "«Forse non è andata perché…»",
+        "come": "Immagini allegre di oggi con un testo a schermo che spiega perché un fallimento passato si è rivelato una fortuna."
       },
       {
-        "nome": "Curiosità inquietante",
-        "come": "Clip d'atmosfera con un fatto strano scritto a schermo: funziona per storia, musei, luoghi e racconti di Halloween."
+        "nome": "Carosello «In realtà…»",
+        "come": "Un carosello di foto in cui ogni scorrimento rivela un dettaglio che cambia la storia: adatto anche a prodotti e dietro le quinte."
       },
       {
-        "nome": "Prova della ricetta virale",
-        "come": "Prova in diretta una ricetta che gira sui social (in questi giorni lo «yogurt filante») e mostra il risultato vero, anche se va male."
-      },
-      {
-        "nome": "Mini-serie a episodi",
-        "come": "Racconta una storia in più video numerati, ognuno con un aggancio nei primi secondi e un finale che fa aspettare il prossimo."
+        "nome": "Soft launch «My Moon My Man»",
+        "come": "Mostra solo una mano, una giacca o un'ombra e svela la persona (o il prodotto) intera sul ritornello."
       }
     ],
-    "hashtag": [
-      {
-        "tag": "#pregapernoi",
-        "nicchia": "comicita",
-        "nota": "Trend nato nelle scuole italiane (Virgilio, 12 ottobre): la classe risponde «prega per noi» all'appello. Alcuni prof hanno dato note: usalo solo se pertinente e con rispetto."
-      },
-      {
-        "tag": "#holidayshopping",
-        "nicchia": "business",
-        "nota": "In forte crescita secondo TikTok (dati USA, +263% a settembre): utile per contenuti su regali e offerte di fine anno."
-      }
-    ],
+    "hashtag": [],
     "suoni": [
       {
-        "nome": "Ramalama (Bang Bang) – Róisín Murphy",
-        "nota": "Per la «sfilata del costume» di Halloween (Buffer, NewEngen); tendenza internazionale, non verificata per l'Italia."
+        "nome": "Time – Pink Floyd",
+        "nota": "Per il trend «allora e adesso»: secondo OndaRock (11 novembre) l'audio era già in oltre 327.000 video; segnalato anche da SocialPilot."
       },
       {
-        "nome": "Be OK – Ingrid Michaelson",
-        "nota": "Per il trend «I just wanna be ok» con testo a schermo (Buffer, Ramdam, NewEngen); internazionale."
+        "nome": "Un bacio all'improvviso – Rocco Hunt & Ana Mena",
+        "nota": "Nella classifica italiana di Metricool (24 novembre): video di coppia e colpi di fulmine."
       },
       {
-        "nome": "Spooky, Scary Skeletons (House VIP Remix)",
-        "nota": "Usato per ricette e dolci di Halloween secondo Buffer; internazionale."
+        "nome": "Dedicato a te – Le Vibrazioni",
+        "nota": "Metricool Italia: video nostalgici e ricordi dei primi anni 2000."
       },
       {
-        "nome": "Pray For Me – The Weeknd & Kendrick Lamar",
-        "nota": "Per il trend degli amici che entrano al rallentatore (NewEngen); internazionale."
+        "nome": "La Prima Volta – Negramaro",
+        "nota": "Metricool Italia: storie personali e traguardi importanti."
+      },
+      {
+        "nome": "Pregiudicati – Skinny",
+        "nota": "Metricool Italia: streetwear, auto e contenuti dal tono deciso."
+      },
+      {
+        "nome": "My Moon My Man – Finneas (cover di niki)",
+        "nota": "Per il soft launch secondo SocialPilot; tendenza internazionale."
       }
     ],
-    "nota": "Questa settimana abbiamo trovato in fonti italiane solo il trend scolastico #pregapernoi e la ricetta dello yogurt filante: suoni e altri format sono internazionali. Per i dati italiani del momento apri il TikTok Creative Center dal tuo account e, se hai un account business, filtra i suoni «Approved for Business Use»."
+    "nota": "Questa settimana non abbiamo trovato in fonti affidabili hashtag italiani in crescita, quindi la lista è vuota. I suoni italiani vengono dalla classifica di Metricool; gli altri format sono internazionali. Per i dati italiani del momento apri il TikTok Creative Center dal tuo account (secondo Buffer le liste dei suoni sono in fase di modifica) e, se hai un account business, usa solo suoni della Commercial Music Library."
   },
   "fonti": [
     {
-      "titolo": "Hootsuite – How the TikTok algorithm works in 2026 (agg. 14 ottobre 2026)",
+      "titolo": "Hootsuite – How the TikTok algorithm works in 2026 (agg. 17 novembre 2026)",
       "url": "https://blog.hootsuite.com/tiktok-algorithm/"
     },
     {
-      "titolo": "SocialBee – TikTok updates, news and features (ottobre 2026)",
-      "url": "https://socialbee.com/blog/tiktok-updates-news-features/"
+      "titolo": "Social Media Today – TikTok adds new AI transparency and parental controls (22 novembre 2026)",
+      "url": "https://www.socialmediatoday.com/news/tiktok-adds-new-ai-transparency-and-parental-controls/875424/"
     },
     {
-      "titolo": "Social Media Today – TikTok shares Black Friday, Cyber Monday promotion tips (20 ottobre 2026)",
-      "url": "https://www.socialmediatoday.com/news/tiktok-shares-black-friday-cyber-monday-promotion-tips/833546/"
+      "titolo": "Metricool – 2026 TikTok News: The Definitive Timeline for Creators (agg. 19 novembre 2026)",
+      "url": "https://metricool.com/tiktok-news"
     },
     {
-      "titolo": "Social Media Today – TikTok inks microdrama partnership with Made By Us studios (14 ottobre 2026)",
-      "url": "https://www.socialmediatoday.com/news/tiktok-inks-microdrama-partnership-with-made-by-us-studios/833055/"
+      "titolo": "Metricool – Canzoni virali TikTok del momento (agg. 24 novembre 2026)",
+      "url": "https://metricool.com/it/canzoni-virali-tiktok/"
     },
     {
-      "titolo": "ANSA – Proteste e social, TikTok avvia una task force (21 ottobre 2026)",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/10/21/proteste-e-battage-social-tiktok-avvia-una-task-force_94c40d6a-2f99-4e8e-815f-590705e1adc5.html"
-    },
-    {
-      "titolo": "Buffer – Trending songs on TikTok, ottobre 2026 (20 ottobre)",
+      "titolo": "Buffer – Trending songs on TikTok, novembre 2026 (18 novembre)",
       "url": "https://buffer.com/resources/trending-songs-tiktok/"
     },
     {
-      "titolo": "NewEngen – TikTok Trends: October 2026 (agg. 26 ottobre)",
-      "url": "https://newengen.com/insights/tiktok-trends/"
+      "titolo": "SocialPilot – Trending TikTok Sounds & Viral Trends in November 2026 (agg. 17 novembre)",
+      "url": "https://www.socialpilot.co/blog/tiktok-trends"
     },
     {
-      "titolo": "Ramdam – TikTok Trends October 2026 (agg. 19 ottobre)",
-      "url": "https://www.ramd.am/blog/trends-tiktok"
+      "titolo": "OndaRock – Pink Floyd: un brano storico diventa virale su TikTok (11 novembre 2026)",
+      "url": "https://www.ondarock.it/news/pink-floyd-un-brano-storico-diventa-virale-su-tiktok-dopo-oltre-50-anni/"
     },
     {
-      "titolo": "Virgilio Sapere – Nelle scuole italiane impazza il trend «Prega per noi» (12 ottobre 2026)",
-      "url": "https://sapere.virgilio.it/scuola/mondo-scuola/nelle-scuole-italiane-impazza-il-trend-prega-per-noi-cos-e"
-    },
-    {
-      "titolo": "Gustoblog – Lo yogurt filante che spopola sui social (23 ottobre 2026)",
-      "url": "https://www.gustoblog.it/2026/10/23/stretchy-yogurt-yogurt-filante-virale/"
+      "titolo": "Rivista Studio – Darsi al brain stacking per curarsi dal brain rot (28 novembre 2026)",
+      "url": "https://www.rivistastudio.com/brain-stacking-trend-tiktok-cos-e/"
     }
   ],
   "checklistExtra": [
     "Etichetta \"Contenuto generato con AI\" se usi voci, immagini o personaggi creati con l'AI",
     "Nessuna filigrana di altre app (CapCut, Instagram…)",
-    "Hashtag specifici della nicchia, niente #fyp o #viral",
-    "Argomento detto a voce e scritto a schermo nei primi secondi",
-    "Account business: controlla che il suono sia approvato per uso commerciale",
-    "Temi di cronaca o proteste: dal 21 ottobre TikTok Italia applica controlli più severi e limita la monetizzazione di queste LIVE"
+    "Pochi hashtag specifici della nicchia, niente #fyp o #viral",
+    "Argomento detto a voce, scritto a schermo e ripetuto nella caption",
+    "Controlla le parole chiave assegnate al video e togli quelle sbagliate",
+    "Account business: usa solo suoni della Commercial Music Library",
+    "Temi di cronaca o proteste: TikTok Italia applica controlli più severi"
   ]
 }
