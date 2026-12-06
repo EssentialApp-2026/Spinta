@@ -1,0 +1,222 @@
+{
+  "versione": 1,
+  "settimana": "2026-W50",
+  "dal": "2026-12-06",
+  "al": "2026-12-13",
+  "scritto": "2026-12-05",
+  "voto_fino_a": "2026-12-09",
+  "regalo": "2026-12-11",
+  "idee": {
+    "A": "Le squadre del calcetto",
+    "B": "Timer della lavatrice",
+    "C": "Quanti caffè oggi"
+  },
+  "idee_id": {
+    "A": "squadre-calcetto",
+    "B": "lavatrice",
+    "C": "caffe-conta"
+  },
+  "nota": "Settimana preparata da Spinta in automatico (automatico/settimana.py): domenica Piazza Medaglie d'Oro e tre idee; lunedì, martedì e mercoledì uno sketch per idea (si capisce anche senza conoscere Gennarino), mercoledì sera chiude il voto, giovedì il risultato, venerdì il regalo, sabato si smonta la bancarella. Risultato e regalo sono pronti per tutte e tre le idee; se nessuno vota c'è «Niente voti, niente app».",
+  "telefoni": {
+    "A": {
+      "nome": "Calcetto",
+      "emoji": "⚽"
+    },
+    "B": {
+      "nome": "Lavatrice",
+      "emoji": "🫧"
+    },
+    "C": {
+      "nome": "Caffè",
+      "emoji": "☕"
+    }
+  },
+  "puntate": [
+    {
+      "id": "piazza-nuova",
+      "tipo": "idee",
+      "giorno": "domenica",
+      "titolo": "Piazza nuova, tre idee nuove",
+      "data": "2026-12-06",
+      "copione": [
+        "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
+        "Uè guagliù, il bancariello si è spostato in Piazza Medaglie d'Oro!",
+        "A: Le squadre del calcetto.",
+        "B: Timer della lavatrice.",
+        "C: Quanti caffè oggi.",
+        "Scrivete la lettera nei commenti, fino a mercoledì sera.",
+        "Venerdì la più votata è sul banco, gratis."
+      ],
+      "apertura": "piazza-2026-W50.mp4",
+      "aperturaFrasi": 2
+    },
+    {
+      "id": "sketch-A",
+      "tipo": "libera",
+      "giorno": "lunedì",
+      "titolo": "Sketch: le squadre del calcetto",
+      "variante": "storia",
+      "idea": "A",
+      "copione": [
+        "Mamma mia, mezz'ora per fare le squadre e dieci minuti di partita!",
+        "E il calcetto: chi fa le squadre?",
+        "Ho l'app per voi: «Le squadre del calcetto», l'idea A.",
+        "Scrivete chi gioca e la sorte fa le squadre giuste.",
+        "Scrivete A nei commenti: si vota fino a mercoledì sera!"
+      ]
+    },
+    {
+      "id": "sketch-B",
+      "tipo": "libera",
+      "giorno": "martedì",
+      "titolo": "Sketch: i panni dimenticati in lavatrice",
+      "variante": "pov",
+      "idea": "B",
+      "copione": [
+        "POV: i panni lasciati in lavatrice fino al giorno dopo!",
+        "E la lavatrice: quante volte i panni restano dentro?",
+        "Ho l'app per voi: «Timer della lavatrice», l'idea B.",
+        "Scegliete il lavaggio e vi suono quando è finito.",
+        "Scrivete B nei commenti: si vota fino a domani sera!"
+      ]
+    },
+    {
+      "id": "sketch-C",
+      "tipo": "libera",
+      "giorno": "mercoledì",
+      "titolo": "Sketch: i caffè che non si contano",
+      "variante": "storia",
+      "idea": "C",
+      "copione": [
+        "Mamma mia, alle undici sono già al quarto caffè!",
+        "E il caffè: quanti ne prendete al giorno?",
+        "Ho l'app per voi: «Quanti caffè oggi», l'idea C.",
+        "Toccate ogni caffè e vi faccio vedere la settimana.",
+        "Scrivete C nei commenti, oppure A o B: il voto chiude stasera!"
+      ]
+    },
+    {
+      "id": "risultato-A",
+      "tipo": "risultato",
+      "giorno": "giovedì",
+      "titolo": "Risultato del voto",
+      "vince": "A",
+      "copione": [
+        "Ha vinto la A: le squadre si fanno in un secondo!",
+        "Uè guagliù, ho contato i voti e avete scelto voi.",
+        "Ha vinto la A: Le squadre del calcetto.",
+        "Scrivete chi gioca e la sorte fa le squadre giuste.",
+        "Da oggi ci lavoro, giorno e notte.",
+        "Venerdì è sul banco, gratis per tutti.",
+        "In che ruolo giocate? Ditemelo nei commenti!"
+      ]
+    },
+    {
+      "id": "risultato-B",
+      "tipo": "risultato",
+      "giorno": "giovedì",
+      "titolo": "Risultato del voto",
+      "vince": "B",
+      "copione": [
+        "Ha vinto la B: i panni non puzzano più!",
+        "Uè guagliù, ho contato i voti e avete scelto voi.",
+        "Ha vinto la B: Timer della lavatrice.",
+        "Scegliete il lavaggio e vi suono quando è finito.",
+        "Da oggi ci lavoro, giorno e notte.",
+        "Venerdì è sul banco, gratis per tutti.",
+        "Voi stendete fuori o dentro? Ditemelo nei commenti!"
+      ]
+    },
+    {
+      "id": "risultato-C",
+      "tipo": "risultato",
+      "giorno": "giovedì",
+      "titolo": "Risultato del voto",
+      "vince": "C",
+      "copione": [
+        "Ha vinto la C: i caffè si contano da soli!",
+        "Uè guagliù, ho contato i voti e avete scelto voi.",
+        "Ha vinto la C: Quanti caffè oggi.",
+        "Toccate ogni caffè e vi faccio vedere la settimana.",
+        "Da oggi ci lavoro, giorno e notte.",
+        "Venerdì è sul banco, gratis per tutti.",
+        "Quanti caffè prendete voi? Ditemelo nei commenti!"
+      ]
+    },
+    {
+      "id": "nessun-voto",
+      "tipo": "nessuno",
+      "giorno": "giovedì",
+      "titolo": "Niente voti, niente app",
+      "copione": [
+        "Zero voti: questa volta niente app.",
+        "Uè guagliù, ho letto tutti i commenti.",
+        "Ma nessuno ha scritto A, B o C.",
+        "Mi dispiace: venerdì niente regalo.",
+        "Domenica torno con tre idee nuove.",
+        "Basta una lettera nei commenti e decidete voi!"
+      ]
+    },
+    {
+      "id": "regalo-A",
+      "tipo": "regalo",
+      "giorno": "venerdì",
+      "titolo": "Il regalo è sul banco",
+      "vince": "A",
+      "copione": [
+        "Le squadre le fa la sorte!",
+        "Scrivete chi gioca stasera.",
+        "Toccate e la sorte fa le squadre.",
+        "Uè guagliù, è il regalo del venerdì: Le squadre del calcetto.",
+        "Gratis, senza registrazione: link nel profilo.",
+        "Mandatela a chi vuole sempre i più forti!"
+      ]
+    },
+    {
+      "id": "regalo-B",
+      "tipo": "regalo",
+      "giorno": "venerdì",
+      "titolo": "Il regalo è sul banco",
+      "vince": "B",
+      "copione": [
+        "La lavatrice vi chiama!",
+        "Scegliete quanto dura il lavaggio.",
+        "Vi suono quando è ora di stendere.",
+        "Uè guagliù, è il regalo del venerdì: Timer della lavatrice.",
+        "Gratis, senza registrazione: link nel profilo.",
+        "Mandatela a chi si scorda i panni in lavatrice!"
+      ]
+    },
+    {
+      "id": "regalo-C",
+      "tipo": "regalo",
+      "giorno": "venerdì",
+      "titolo": "Il regalo è sul banco",
+      "vince": "C",
+      "copione": [
+        "I caffè sono contati!",
+        "Toccate più a ogni caffè.",
+        "Vi faccio vedere come va la settimana.",
+        "Uè guagliù, è il regalo del venerdì: Quanti caffè oggi.",
+        "Gratis, senza registrazione: link nel profilo.",
+        "Mandatela a chi vive di caffè!"
+      ]
+    },
+    {
+      "id": "smontaggio",
+      "tipo": "libera",
+      "giorno": "sabato",
+      "titolo": "Si smonta la bancarella",
+      "copione": [
+        "Sabato si smonta: domani cambio piazza!",
+        "Uè guagliù, chiudo la tenda e piego il banco.",
+        "Arrotolo le lampadine e metto tutto nel carretto.",
+        "Saluto Piazza Medaglie d'Oro: grazie per questa settimana!",
+        "Dove vado domani? Non ve lo dico ancora.",
+        "Domani piazza nuova e tre idee nuove da votare.",
+        "Secondo voi dove mi sposto? Scrivetelo nei commenti!"
+      ]
+    }
+  ],
+  "piazza": "Piazza Medaglie d'Oro"
+}

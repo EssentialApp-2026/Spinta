@@ -1,59 +1,57 @@
-settimana 2026-W49 dal 2026-11-29
-idee: ['La tombola con la smorfia', 'Quanto manca a…', 'Cambia lo spazzolino']
-$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 automatico/piazza.py 2026-W49 Tombola:🎄 Manca:⏳ Cambio:🪥
-{"piazza": "Piazza Matteotti", "file": "piazza-2026-W49.mp4", "poster": "piazza-2026-W49.jpg", "foto": "File:Napoli - Palazzo delle poste.jpg", "licenza": "Public domain", "pagina": "https://commons.wikimedia.org/wiki/File:Napoli_-_Palazzo_delle_poste.jpg", "torna": false}
- persone tolte: 24, foto rifatta per il 2.3%
-persone tolte: 1, foto rifatta per il 0.1%
+settimana 2026-W50 dal 2026-12-06
+idee: ['Le squadre del calcetto', 'Timer della lavatrice', 'Quanti caffè oggi']
+$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 automatico/piazza.py 2026-W50 Calcetto:⚽ Lavatrice:🫧 Caffè:☕
+{"piazza": "Piazza Medaglie d'Oro", "file": "piazza-2026-W50.mp4", "poster": "piazza-2026-W50.jpg", "foto": "File:Piazza Medaglie d'oro -2- Naples.jpg", "licenza": "CC0", "pagina": "https://commons.wikimedia.org/wiki/File:Piazza_Medaglie_d%27oro_-2-_Naples.jpg", "torna": false}
+persone tolte: 17, foto rifatta per il 4.8%
 
-sketch: ['pov', 'storia', 'pov'] · prova
-$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 claude/controlla.py /home/runner/work/Spinta/Spinta/claude/settimana-2026-W49.json
-avviso: 44 frasi senza voce nuova (useranno Piper), es. «Uè guagliù, il bancariello si è spostato in Piazza Matteotti!»
-ok: 2026-W49 · 12 puntate
+sketch: ['storia', 'pov', 'storia'] · prova
+$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 claude/controlla.py /home/runner/work/Spinta/Spinta/claude/settimana-2026-W50.json
+avviso: 43 frasi senza voce nuova (useranno Piper), es. «Uè guagliù, il bancariello si è spostato in Piazza Medaglie d'Oro!»
+ok: 2026-W50 · 12 puntate
  
-$ /home/runner/mako/bin/python automatico/voce_mako.py settimana /home/runner/work/Spinta/Spinta/claude/settimana-2026-W49.json
-.82 somiglia 0.813 (27s) | Mandatela a chi conta i giorni e le vacanze.
-m52.mp3 | Le cose di casa si cambiano in tempo!
-   seme 0: capito 1.00 somiglia 0.752 (22s) | Le cose di casa si cambiano in tempo.
-   seme 1: capito 1.00 somiglia 0.780 (26s) | Le cose di casa si cambiano in tempo.
-m53.mp3 | Spazzolino, filtri, lenzuola: dite ogni quanto.
-   seme 0: capito 1.00 somiglia 0.788 (28s) | Spazzolino, filtri, lenzuola, dite ogni quanto.
-   seme 1: capito 0.57 somiglia 0.757 (28s) | Spazzolino, filtri, l'ensuola, di de ogni quanto.
-m54.mp3 | Vi avviso quando tocca.
-   seme 0: capito 0.75 somiglia 0.698 (20s) | di avviso quando tocca.
-   seme 1: capito 0.75 somiglia 0.687 (19s) | Vi abbiso quando tocca.
-m55.mp3 | Uè guagliù, è il regalo del venerdì: Cambia lo spazzolino.
-   seme 0: capito 0.80 somiglia 0.775 (28s) | Weh, Guayou, è il regalo del venerdì, cambia lo spazzolino.
-   seme 1: capito 0.80 somiglia 0.787 (31s) | Weh, Guayou, è il regalo del venerdì, cambia lo spazzolino.
-m56.mp3 | Mandatela a chi ha lo spazzolino di due anni fa!
-   seme 0: capito 1.00 somiglia 0.805 (25s) | Mandatela a chi ha lo spazzolino di due anni fa.
-   seme 1: capito 0.63 somiglia 0.775 (25s) | Mandate la achia lo spazzolino di due anni fa.
+$ /home/runner/mako/bin/python automatico/voce_mako.py settimana /home/runner/work/Spinta/Spinta/claude/settimana-2026-W50.json
+   seme 0: capito 1.00 somiglia 0.774 (48s) | Mandatela a chi si scorda i panni in lavatrice.
+   seme 1: capito 0.89 somiglia 0.739 (45s) | Mandatela a chi si scorda i banni in lavatrice.
+m52.mp3 | I caffè sono contati!
+   seme 0: capito 1.00 somiglia 0.740 (37s) | I caffè sono contati.
+   seme 1: capito 1.00 somiglia 0.765 (35s) | I caffè sono contati.
+m53.mp3 | Toccate più a ogni caffè.
+   seme 0: capito 1.00 somiglia 0.659 (39s) | Toccate più a ogni caffè.
+   seme 1: capito 1.00 somiglia 0.714 (38s) | Toccate più a ogni caffè.
+m54.mp3 | Vi faccio vedere come va la settimana.
+   seme 0: capito 1.00 somiglia 0.780 (52s) | Vi faccio vedere come va la settimana.
+   seme 1: capito 1.00 somiglia 0.740 (44s) | Vi faccio vedere come va la settimana.
+m55.mp3 | Uè guagliù, è il regalo del venerdì: Quanti caffè oggi.
+   seme 0: capito 0.80 somiglia 0.769 (62s) | Weh, Gualiu, è il regalo del venerdì quanti caffè oggi.
+   seme 1: capito 0.80 somiglia 0.805 (55s) | Weh, Guayou, è il regalo del venerdì, quanti caffè oggi!
+m56.mp3 | Mandatela a chi vive di caffè!
+   seme 0: capito 1.00 somiglia 0.762 (41s) | Mandatela a chi vive di caffè.
+   seme 1: capito 1.00 somiglia 0.743 (48s) | Mandatela a chi vive di caffè.
 m57.mp3 | Sabato si smonta: domani cambio piazza!
-   seme 0: capito 1.00 somiglia 0.780 (29s) | Sabato si smonta, domani cambio piazza.
-   seme 1: capito 1.00 somiglia 0.800 (30s) | Sabato si smonta, domani cambio piazza.
+   seme 0: capito 1.00 somiglia 0.783 (54s) | Sabato si smonta, domani cambio piazza.
+   seme 1: capito 1.00 somiglia 0.796 (57s) | Sabato si smonta, domani cambio piazza.
 m58.mp3 | Uè guagliù, chiudo la tenda e piego il banco.
-   seme 0: capito 0.78 somiglia 0.769 (30s) | Weh, Guayu, chiudo la tenda e piego il banco.
-   seme 1: capito 0.78 somiglia 0.751 (31s) | We, Guayou, chiudo la tenda e piego il banco.
+   seme 0: capito 0.78 somiglia 0.773 (55s) | Weh, Guayu, chiudo la tenda e piego il banco.
+   seme 1: capito 0.78 somiglia 0.755 (56s) | We, Guayou, chiudo la tenda e piego il banco.
 m59.mp3 | Arrotolo le lampadine e metto tutto nel carretto.
-   seme 0: capito 0.88 somiglia 0.758 (29s) | Arrotolo le lampadine e metto tutto nel scarvetto.
-   seme 1: capito 1.00 somiglia 0.723 (28s) | Arrotolo le lampadine e metto tutto nel carretto.
-m60.mp3 | Saluto Piazza Matteotti: grazie per questa settimana!
-   seme 0: capito 1.00 somiglia 0.781 (27s) | Saluto Piazza Matteotti, grazie per questa settimana.
-   seme 1: capito 1.00 somiglia 0.778 (28s) | Saluto Piazza Matteotti grazie per questa settimana!
+   seme 0: capito 0.88 somiglia 0.759 (54s) | Arrotolo le lampadine e metto tutto nel scarvetto.
+   seme 1: capito 1.00 somiglia 0.730 (52s) | Arrotolo le lampadine e metto tutto nel carretto.
+m60.mp3 | Saluto Piazza Medaglie d'Oro: grazie per questa settimana!
+   seme 0: capito 0.89 somiglia 0.761 (54s) | Saluto Piazza Medaie d'Oro, grazie per questa settimana.
+   seme 1: capito 0.95 somiglia 0.783 (58s) | Saluto, piazza, medaglie e d'oro. Grazie per questa settimana.
 m61.mp3 | Dove vado domani? Non ve lo dico ancora.
-   seme 0: capito 1.00 somiglia 0.776 (29s) | Dove vado domani? Non ve lo dico ancora.
-   seme 1: capito 1.00 somiglia 0.794 (30s) | Dove vado domani? Non ve lo dico ancora!
+   seme 0: capito 1.00 somiglia 0.777 (55s) | Dove vado domani? Non ve lo dico ancora.
+   seme 1: capito 1.00 somiglia 0.795 (58s) | Dove vado domani? Non ve lo dico ancora!
 m62.mp3 | Domani piazza nuova e tre idee nuove da votare.
-   seme 0: capito 1.00 somiglia 0.787 (27s) | Domani, piazza nuova e tre idee nuove da votare.
-   seme 1: capito 0.82 somiglia 0.783 (27s) | Domani piazza nuova e 3D nuove da votare.
+   seme 0: capito 1.00 somiglia 0.787 (53s) | Domani, piazza Nuova e Tre idee nuove da votare.
+   seme 1: capito 0.82 somiglia 0.780 (52s) | Domani piazza nuova e 3D nuove da votare.
 m63.mp3 | Secondo voi dove mi sposto? Scrivetelo nei commenti!
-   seme 0: capito 1.00 somiglia 0.690 (28s) | Secondo voi dove mi sposto, scrivetelo nei commenti.
-   seme 1: capito 1.00 somiglia 0.751 (27s) | Secondo voi dove mi sposto, scrivetelo nei commenti.
-2026-W49: 63 battute, copie: capito 0.94, somiglia 0.769
- ignment_repetition=tensor(False), token_repetition=False
-WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
-WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
-WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
-WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+   seme 0: capito 1.00 somiglia 0.688 (53s) | Secondo voi dove mi sposto, scrivetelo nei commenti.
+   seme 1: capito 0.80 somiglia 0.754 (53s) | Secondo voi dovemi sposto, scrivetelo nei commenti.
+2026-W50: 63 battute, copie: capito 0.95, somiglia 0.762
+ t_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6324
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
 WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
 WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
 WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
@@ -68,13 +66,15 @@ WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS tok
 WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
 WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
 WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
 
-$ /home/runner/mako/bin/python automatico/voce_mako.py installa 2026-W49
-2026-W49 installata: 63 battute nuove, 63 in tutto
+$ /home/runner/mako/bin/python automatico/voce_mako.py installa 2026-W50
+2026-W50 installata: 63 battute nuove, 63 in tutto
  
 voce: mako
-$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 claude/controlla.py /home/runner/work/Spinta/Spinta/claude/settimana-2026-W49.json
+$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3 claude/controlla.py /home/runner/work/Spinta/Spinta/claude/settimana-2026-W50.json
 voci: tutte le frasi hanno la voce nuova
-ok: 2026-W49 · 12 puntate
+ok: 2026-W50 · 12 puntate
  
-fatto 2026-W49
+fatto 2026-W50

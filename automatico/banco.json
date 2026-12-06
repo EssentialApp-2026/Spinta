@@ -294,6 +294,55 @@
    ],
    "conteggio": "",
    "vince": ""
+  },
+  {
+   "settimana": "2026-W50",
+   "dal": "2026-12-06T00:00:00+01:00",
+   "chiude": "2026-12-09T23:59:00+01:00",
+   "uscita": "2026-12-11T19:00:00+01:00",
+   "piazza": "Piazza Medaglie d'Oro",
+   "regali": {
+    "A": {
+     "id": "squadre-calcetto",
+     "nome": "Le squadre del calcetto",
+     "emoji": "⚽",
+     "descrizione": "Scrivi chi gioca e la sorte fa due squadre in un secondo, oppure sceglie chi va in porta. Senza ripetere finché non sono usciti tutti.",
+     "link": "../Spinta/regali/2026-W50/squadre-calcetto/"
+    },
+    "B": {
+     "id": "lavatrice",
+     "nome": "Timer della lavatrice",
+     "emoji": "🫧",
+     "descrizione": "Scegli quanto dura il lavaggio e ti suono quando è ora di stendere, anche col promemoria nel calendario. Funziona anche senza internet.",
+     "link": "../Spinta/regali/2026-W50/lavatrice/"
+    },
+    "C": {
+     "id": "caffe-conta",
+     "nome": "Quanti caffè oggi",
+     "emoji": "☕",
+     "descrizione": "Un tocco a ogni caffè, e anche per l'acqua: vedi quanti ne hai presi oggi e come va la settimana. Funziona anche senza internet.",
+     "link": "../Spinta/regali/2026-W50/caffe-conta/"
+    }
+   },
+   "opzioni": [
+    {
+     "lettera": "A",
+     "idea": "Le squadre del calcetto",
+     "voti": 0
+    },
+    {
+     "lettera": "B",
+     "idea": "Timer della lavatrice",
+     "voti": 0
+    },
+    {
+     "lettera": "C",
+     "idea": "Quanti caffè oggi",
+     "voti": 0
+    }
+   ],
+   "conteggio": "",
+   "vince": ""
   }
  ]
 }

@@ -809,6 +809,15 @@
    "foto": "File:Napoli - Palazzo delle poste.jpg",
    "licenza": "Public domain",
    "descrizione": "Volo in avanti su Piazza Matteotti (foto vera, Public domain: «Napoli - Palazzo delle poste.jpg», nessun credito da citare; le persone vere sono state tolte da automatico/persone.py) fino alla bancarella di Gennarino coi telefoni della settimana. Fatta in automatico da automatico/piazza.py. Si usa solo come apertura della puntata della domenica."
+  },
+  {
+   "file": "piazza-2026-W50.mp4",
+   "poster": "piazza-2026-W50.jpg",
+   "settimana": "2026-W50",
+   "piazza": "Piazza Medaglie d'Oro",
+   "foto": "File:Piazza Medaglie d'oro -2- Naples.jpg",
+   "licenza": "CC0",
+   "descrizione": "Volo in avanti su Piazza Medaglie d'Oro (foto vera, CC0: «Piazza Medaglie d'oro -2- Naples.jpg», nessun credito da citare; le persone vere sono state tolte da automatico/persone.py) fino alla bancarella di Gennarino coi telefoni della settimana. Fatta in automatico da automatico/piazza.py. Si usa solo come apertura della puntata della domenica."
   }
  ]
 }

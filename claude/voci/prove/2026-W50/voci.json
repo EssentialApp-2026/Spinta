@@ -1,0 +1,639 @@
+{
+ "settimana": "2026-W50",
+ "vivacita": 0.6,
+ "cfg": 0.5,
+ "riferimento": "mako-w43s-1 (prova «vivace» scelta da Sam, 25 ottobre)",
+ "battute": [
+  {
+   "file": "m01.mp3",
+   "testo": "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.746,
+   "sentito": "Tre fastidi di tutti i giorni, tre app, quale vi regalo?",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m02.mp3",
+   "testo": "Uè guagliù, il bancariello si è spostato in Piazza Medaglie d'Oro!",
+   "fonte": "copia",
+   "capito": 0.75,
+   "somiglia": 0.819,
+   "sentito": "Weh, Guayu, il bancariello si è spostato in piazza Medaille d'Oro.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m03.mp3",
+   "testo": "A: Le squadre del calcetto.",
+   "fonte": "copia",
+   "capito": 0.89,
+   "somiglia": 0.671,
+   "sentito": "Le squadre del calcetto",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m04.mp3",
+   "testo": "B: Timer della lavatrice.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.755,
+   "sentito": "B) timer della lavatrice",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m05.mp3",
+   "testo": "C: Quanti caffè oggi.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.72,
+   "sentito": "Ci quanti caffè oggi?",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m06.mp3",
+   "testo": "Scrivete la lettera nei commenti, fino a mercoledì sera.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.774,
+   "sentito": "Scrivete la lettera nei commenti fino a mercoledì sera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m07.mp3",
+   "testo": "Venerdì la più votata è sul banco, gratis.",
+   "fonte": "copia",
+   "capito": 0.88,
+   "somiglia": 0.819,
+   "sentito": "Venedi la più votata è sul banco, gratis!",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m08.mp3",
+   "testo": "Mamma mia, mezz'ora per fare le squadre e dieci minuti di partita!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.829,
+   "sentito": "Mamma mia, mezz'ora per fare le squadre e 10 minuti di partita.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m09.mp3",
+   "testo": "E il calcetto: chi fa le squadre?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.74,
+   "sentito": "e il calcetto chi fa le squadre?",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m10.mp3",
+   "testo": "Ho l'app per voi: «Le squadre del calcetto», l'idea A.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.77,
+   "sentito": "Ho l'app per voi, le squadre del calcetto, l'idea A.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m11.mp3",
+   "testo": "Scrivete chi gioca e la sorte fa le squadre giuste.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.732,
+   "sentito": "Scrivete chi gioca e la sorte fa le squadre giuste.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m12.mp3",
+   "testo": "Scrivete A nei commenti: si vota fino a mercoledì sera!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.745,
+   "sentito": "Scrivete a nei commenti, si vota fino a mercoledì sera.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m13.mp3",
+   "testo": "POV: i panni lasciati in lavatrice fino al giorno dopo!",
+   "fonte": "copia",
+   "capito": 0.9,
+   "somiglia": 0.803,
+   "sentito": "POV, i panni lasciati in navatrice fino al giorno dopo.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m14.mp3",
+   "testo": "E la lavatrice: quante volte i panni restano dentro?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.801,
+   "sentito": "E la lavatrice, quante volte i panni restano dentro?",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m15.mp3",
+   "testo": "Ho l'app per voi: «Timer della lavatrice», l'idea B.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.804,
+   "sentito": "Ho l'app per voi, Timer della lavatrice, l'idea B.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m16.mp3",
+   "testo": "Scegliete il lavaggio e vi suono quando è finito.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.777,
+   "sentito": "Scegliete il lavaggio e vi suono quando è finito.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m17.mp3",
+   "testo": "Scrivete B nei commenti: si vota fino a domani sera!",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.776,
+   "sentito": "Scrivete bene i commenti, si vota fino a domani sera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m18.mp3",
+   "testo": "Mamma mia, alle undici sono già al quarto caffè!",
+   "fonte": "copia",
+   "capito": 0.89,
+   "somiglia": 0.817,
+   "sentito": "Mamma mia, alle 11 sono già al quarto caffè.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m19.mp3",
+   "testo": "E il caffè: quanti ne prendete al giorno?",
+   "fonte": "copia",
+   "capito": 0.88,
+   "somiglia": 0.748,
+   "sentito": "e i caffè quanti ne prendete al giorno?",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m20.mp3",
+   "testo": "Ho l'app per voi: «Quanti caffè oggi», l'idea C.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.794,
+   "sentito": "Ho l'app per voi, quanti caffè oggi, l'idea C.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m21.mp3",
+   "testo": "Toccate ogni caffè e vi faccio vedere la settimana.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.766,
+   "sentito": "Toccate ogni caffè e vi faccio vedere la settimana.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m22.mp3",
+   "testo": "Scrivete C nei commenti, oppure A o B: il voto chiude stasera!",
+   "fonte": "copia",
+   "capito": 0.87,
+   "somiglia": 0.788,
+   "sentito": "Scriveteci nei commenti oppure a O B il voto chiude stasera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m23.mp3",
+   "testo": "Ha vinto la A: le squadre si fanno in un secondo!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.793,
+   "sentito": "Ha vinto la A, le squadre si fanno in un secondo.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m24.mp3",
+   "testo": "Uè guagliù, ho contato i voti e avete scelto voi.",
+   "fonte": "copia",
+   "capito": 0.84,
+   "somiglia": 0.744,
+   "sentito": "\"Oeeh, Guagliù, ho contato i voti, avete scelto voi?\"",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m25.mp3",
+   "testo": "Ha vinto la A: Le squadre del calcetto.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.735,
+   "sentito": "Ha vinto la A, le squadre del calcetto.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m26.mp3",
+   "testo": "Da oggi ci lavoro, giorno e notte.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.761,
+   "sentito": "Da oggi ci lavoro giorno e notte.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m27.mp3",
+   "testo": "Venerdì è sul banco, gratis per tutti.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.689,
+   "sentito": "Venerdì è sul banco, gratis per tutti!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m28.mp3",
+   "testo": "In che ruolo giocate? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 0.86,
+   "somiglia": 0.753,
+   "sentito": "In che luolo giocate? Ditemelo nei commenti!",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m29.mp3",
+   "testo": "Ha vinto la B: i panni non puzzano più!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.705,
+   "sentito": "Ha vinto la B, i panni non puzzano più.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m30.mp3",
+   "testo": "Ha vinto la B: Timer della lavatrice.",
+   "fonte": "copia",
+   "capito": 0.86,
+   "somiglia": 0.759,
+   "sentito": "Ha vinto la B, teamer della lavatrice.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m31.mp3",
+   "testo": "Voi stendete fuori o dentro? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.686,
+   "sentito": "voi stendete fuori o dentro, ditemelo nei commenti.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m32.mp3",
+   "testo": "Ha vinto la C: i caffè si contano da soli!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.78,
+   "sentito": "Ha vinto la C, i caffè si contano da soli.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m33.mp3",
+   "testo": "Ha vinto la C: Quanti caffè oggi.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.769,
+   "sentito": "Ha vinto la C quanti caffè oggi.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m34.mp3",
+   "testo": "Quanti caffè prendete voi? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.777,
+   "sentito": "Quanti caffè prendete voi? Ditemelo nei commenti.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m35.mp3",
+   "testo": "Zero voti: questa volta niente app.",
+   "fonte": "copia",
+   "capito": 0.83,
+   "somiglia": 0.746,
+   "sentito": "Zero voti, questa volta niente appina.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m36.mp3",
+   "testo": "Uè guagliù, ho letto tutti i commenti.",
+   "fonte": "copia",
+   "capito": 0.71,
+   "somiglia": 0.76,
+   "sentito": "Weh, Guayou, ho letto tutti i commenti.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m37.mp3",
+   "testo": "Ma nessuno ha scritto A, B o C.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.71,
+   "sentito": "Ma nessuno ha scritto A, B o C.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m38.mp3",
+   "testo": "Mi dispiace: venerdì niente regalo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.781,
+   "sentito": "Mi dispiace venerdì niente regalo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m39.mp3",
+   "testo": "Domenica torno con tre idee nuove.",
+   "fonte": "copia",
+   "capito": 0.83,
+   "somiglia": 0.753,
+   "sentito": "Domenica attorno con tre idee nuove.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m40.mp3",
+   "testo": "Basta una lettera nei commenti e decidete voi!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.794,
+   "sentito": "Basta una lettera nei commenti e decidete voi!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m41.mp3",
+   "testo": "Le squadre le fa la sorte!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.726,
+   "sentito": "Le squadre le fa la sorte.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m42.mp3",
+   "testo": "Scrivete chi gioca stasera.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.742,
+   "sentito": "Scrivete chi gioca stasera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m43.mp3",
+   "testo": "Toccate e la sorte fa le squadre.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.761,
+   "sentito": "Toccate e la sorte fa le squadre.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m44.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Le squadre del calcetto.",
+   "fonte": "copia",
+   "capito": 0.82,
+   "somiglia": 0.774,
+   "sentito": "Weh, Gualiu, è il regalo del venerdì, le squadre del calcetto.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m45.mp3",
+   "testo": "Gratis, senza registrazione: link nel profilo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.812,
+   "sentito": "Gratis, senza registrazione, link nel profilo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m46.mp3",
+   "testo": "Mandatela a chi vuole sempre i più forti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.789,
+   "sentito": "Mandatela a chi vuole sempre i più forti.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m47.mp3",
+   "testo": "La lavatrice vi chiama!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.754,
+   "sentito": "La lavatrice vi chiama",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m48.mp3",
+   "testo": "Scegliete quanto dura il lavaggio.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.741,
+   "sentito": "Scegliete quanto dura il lavaggio.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m49.mp3",
+   "testo": "Vi suono quando è ora di stendere.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.712,
+   "sentito": "Vi suono quando è ora di stendere.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m50.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Timer della lavatrice.",
+   "fonte": "copia",
+   "capito": 0.7,
+   "somiglia": 0.757,
+   "sentito": "Weh, Guayou è il regalo del Venedì, Timer della Lavatrice.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m51.mp3",
+   "testo": "Mandatela a chi si scorda i panni in lavatrice!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.774,
+   "sentito": "Mandatela a chi si scorda i panni in lavatrice.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m52.mp3",
+   "testo": "I caffè sono contati!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.765,
+   "sentito": "I caffè sono contati.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m53.mp3",
+   "testo": "Toccate più a ogni caffè.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.714,
+   "sentito": "Toccate più a ogni caffè.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m54.mp3",
+   "testo": "Vi faccio vedere come va la settimana.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.78,
+   "sentito": "Vi faccio vedere come va la settimana.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m55.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Quanti caffè oggi.",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.805,
+   "sentito": "Weh, Guayou, è il regalo del venerdì, quanti caffè oggi!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m56.mp3",
+   "testo": "Mandatela a chi vive di caffè!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.762,
+   "sentito": "Mandatela a chi vive di caffè.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m57.mp3",
+   "testo": "Sabato si smonta: domani cambio piazza!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.796,
+   "sentito": "Sabato si smonta, domani cambio piazza.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m58.mp3",
+   "testo": "Uè guagliù, chiudo la tenda e piego il banco.",
+   "fonte": "copia",
+   "capito": 0.78,
+   "somiglia": 0.773,
+   "sentito": "Weh, Guayu, chiudo la tenda e piego il banco.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m59.mp3",
+   "testo": "Arrotolo le lampadine e metto tutto nel carretto.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.73,
+   "sentito": "Arrotolo le lampadine e metto tutto nel carretto.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m60.mp3",
+   "testo": "Saluto Piazza Medaglie d'Oro: grazie per questa settimana!",
+   "fonte": "copia",
+   "capito": 0.95,
+   "somiglia": 0.783,
+   "sentito": "Saluto, piazza, medaglie e d'oro. Grazie per questa settimana.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m61.mp3",
+   "testo": "Dove vado domani? Non ve lo dico ancora.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.795,
+   "sentito": "Dove vado domani? Non ve lo dico ancora!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m62.mp3",
+   "testo": "Domani piazza nuova e tre idee nuove da votare.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.787,
+   "sentito": "Domani, piazza Nuova e Tre idee nuove da votare.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m63.mp3",
+   "testo": "Secondo voi dove mi sposto? Scrivetelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.688,
+   "sentito": "Secondo voi dove mi sposto, scrivetelo nei commenti.",
+   "seme": 0,
+   "ripulita": true
+  }
+ ],
+ "ultimo": 63
+}

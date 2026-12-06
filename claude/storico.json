@@ -261,6 +261,37 @@
     "mercoledì: Sketch: lo spazzolino vecchio",
     "sabato: Si smonta la bancarella"
    ]
+  },
+  {
+   "settimana": "2026-W50",
+   "idee": {
+    "A": "Le squadre del calcetto",
+    "B": "Timer della lavatrice",
+    "C": "Quanti caffè oggi"
+   },
+   "piazza": "Piazza Medaglie d'Oro",
+   "fatto_da": "automatico/settimana.py",
+   "hook": [
+    "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
+    "Mamma mia, mezz'ora per fare le squadre e dieci minuti di partita!",
+    "POV: i panni lasciati in lavatrice fino al giorno dopo!",
+    "Mamma mia, alle undici sono già al quarto caffè!",
+    "Ha vinto la A: le squadre si fanno in un secondo!",
+    "Ha vinto la B: i panni non puzzano più!",
+    "Ha vinto la C: i caffè si contano da soli!",
+    "Zero voti: questa volta niente app.",
+    "Le squadre le fa la sorte!",
+    "La lavatrice vi chiama!",
+    "I caffè sono contati!",
+    "Sabato si smonta: domani cambio piazza!"
+   ],
+   "parti": [
+    "domenica: Piazza nuova, tre idee nuove",
+    "lunedì: Sketch: le squadre del calcetto",
+    "martedì: Sketch: i panni dimenticati in lavatrice",
+    "mercoledì: Sketch: i caffè che non si contano",
+    "sabato: Si smonta la bancarella"
+   ]
   }
  ]
 }
