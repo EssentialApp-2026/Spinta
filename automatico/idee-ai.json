@@ -61,6 +61,74 @@
     "09-10"
    ],
    "nota": "Scritta dal modello AI il 25 ottobre 2026 e sistemata a mano da Claude (nome, battute, stagione). Le altre 5 idee di quel giro sono state tolte: doppioni o idee deboli."
+  },
+  {
+   "nome": "Timer per la pizza",
+   "emoji": "🍕",
+   "telefono": "Pizza",
+   "problema": "pizza bruciata",
+   "storia": "Mamma mia, che profumo buono, ma poi la pizza è carbonizzata!",
+   "domandaE": "E la pizza: vi viene mai perfetta?",
+   "vince": "la pizza viene sempre perfetta!",
+   "cosa": "Dite a che temperatura e per quanto, e vi suono quando è pronta.",
+   "domanda": "Qual è il vostro ingrediente preferito sulla pizza? Ditemelo nei commenti!",
+   "regalo": "la pizza viene sempre perfetta!",
+   "righe": [
+    "Dite a che temperatura e per quant'è nel forno.",
+    "Vi suono quando è pronta a tirare fuori."
+   ],
+   "manda": "Mandatela a chi brucia sempre la pizza!",
+   "descrizione": "Scegliete la temperatura e il tempo di cottura, e l'app vi avvisa quando la pizza è pronta. Funziona anche senza internet.",
+   "id": "timer-per-la-pizza",
+   "fatto_da": "ai",
+   "modello": "lmstudio-community/gemma-3-12b-it-GGUF",
+   "voto_ai": 8.8,
+   "scritta": "2026-12-07",
+   "app": {
+    "nome": "Timer per la pizza",
+    "breve": "Pizza",
+    "emoji": "🍕",
+    "tipo": "timer",
+    "slogan": "Pizza croccante e profumata. Un regalo di Gennarino.",
+    "descrizione": "Scegliete la temperatura e il tempo di cottura, e l'app vi avvisa quando la pizza è pronta. Funziona anche senza internet.",
+    "chiave": "timer-per-la-pizza-v1",
+    "opzioni": {
+     "preset": [
+      {
+       "nome": "Pizza croccante",
+       "min": 120
+      },
+      {
+       "nome": "Pizza soffice",
+       "min": 90
+      },
+      {
+       "nome": "Pizza alta e soffice",
+       "min": 150
+      },
+      {
+       "nome": "Pizza veloce",
+       "min": 60
+      }
+     ],
+     "passo": 5,
+     "avvisaPrima": 15,
+     "etichetta": "Cottura",
+     "avvia": "Inizio cottura",
+     "ferma": "Pizza pronta!",
+     "testoPrima": "Mancano {min} minuti alla pizza!",
+     "testoFine": "La pizza è pronta per essere sfornata!",
+     "basta": "Ok, è ora!",
+     "partito": "Cottura iniziata: finisce alle {ora}.",
+     "titoloScelta": "Imposta la temperatura e il tempo",
+     "consigli": [
+      "Controlla sempre la pizza durante la cottura.",
+      "Il tempo può variare a seconda del forno.",
+      "Per una pizza più croccante, aumenta la temperatura e riduci il tempo."
+     ]
+    },
+    "piede": "Gratis, senza registrazione e senza pubblicità. Tutto resta solo sul tuo telefono e funziona anche senza internet."
+   }
   }
  ]
 }
