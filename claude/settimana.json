@@ -1,34 +1,34 @@
 {
   "versione": 1,
-  "settimana": "2026-W50",
-  "dal": "2026-12-06",
-  "al": "2026-12-13",
-  "scritto": "2026-12-05",
-  "voto_fino_a": "2026-12-09",
-  "regalo": "2026-12-11",
+  "settimana": "2026-W52",
+  "dal": "2026-12-20",
+  "al": "2026-12-27",
+  "scritto": "2026-12-13",
+  "voto_fino_a": "2026-12-23",
+  "regalo": "2026-12-25",
   "idee": {
-    "A": "Le squadre del calcetto",
-    "B": "Timer della lavatrice",
-    "C": "Quanti caffè oggi"
+    "A": "Turni delle scale",
+    "B": "Metti giù il telefono",
+    "C": "Le cure del cane e del gatto"
   },
   "idee_id": {
-    "A": "squadre-calcetto",
-    "B": "lavatrice",
-    "C": "caffe-conta"
+    "A": "condominio",
+    "B": "pausa-telefono",
+    "C": "cure-animali"
   },
-  "nota": "Settimana preparata da Spinta in automatico (automatico/settimana.py): domenica Piazza Medaglie d'Oro e tre idee; lunedì, martedì e mercoledì uno sketch per idea (si capisce anche senza conoscere Gennarino), mercoledì sera chiude il voto, giovedì il risultato, venerdì il regalo, sabato si smonta la bancarella. Risultato e regalo sono pronti per tutte e tre le idee; se nessuno vota c'è «Niente voti, niente app».",
+  "nota": "Settimana preparata da Spinta in automatico (automatico/settimana.py): domenica Piazza Amedeo e tre idee; lunedì, martedì e mercoledì uno sketch per idea (si capisce anche senza conoscere Gennarino), mercoledì sera chiude il voto, giovedì il risultato, venerdì il regalo, sabato si smonta la bancarella. Risultato e regalo sono pronti per tutte e tre le idee; se nessuno vota c'è «Niente voti, niente app».",
   "telefoni": {
     "A": {
-      "nome": "Calcetto",
-      "emoji": "⚽"
+      "nome": "Scale",
+      "emoji": "🏢"
     },
     "B": {
-      "nome": "Lavatrice",
-      "emoji": "🫧"
+      "nome": "Pausa",
+      "emoji": "📵"
     },
     "C": {
-      "nome": "Caffè",
-      "emoji": "☕"
+      "nome": "Cure",
+      "emoji": "🐾"
     }
   },
   "puntate": [
@@ -37,31 +37,31 @@
       "tipo": "idee",
       "giorno": "domenica",
       "titolo": "Piazza nuova, tre idee nuove",
-      "data": "2026-12-06",
+      "data": "2026-12-20",
       "copione": [
         "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
-        "Uè guagliù, il bancariello si è spostato in Piazza Medaglie d'Oro!",
-        "A: Le squadre del calcetto.",
-        "B: Timer della lavatrice.",
-        "C: Quanti caffè oggi.",
+        "Uè guagliù, il bancariello si è spostato in Piazza Amedeo!",
+        "A: Turni delle scale.",
+        "B: Metti giù il telefono.",
+        "C: Le cure del cane e del gatto.",
         "Scrivete la lettera nei commenti, fino a mercoledì sera.",
         "Venerdì la più votata è sul banco, gratis."
       ],
-      "apertura": "piazza-2026-W50.mp4",
+      "apertura": "piazza-2026-W52.mp4",
       "aperturaFrasi": 2
     },
     {
       "id": "sketch-A",
       "tipo": "libera",
       "giorno": "lunedì",
-      "titolo": "Sketch: le squadre del calcetto",
+      "titolo": "Sketch: le scale del palazzo",
       "variante": "storia",
       "idea": "A",
       "copione": [
-        "Mamma mia, mezz'ora per fare le squadre e dieci minuti di partita!",
-        "E il calcetto: chi fa le squadre?",
-        "Ho l'app per voi: «Le squadre del calcetto», l'idea A.",
-        "Scrivete chi gioca e la sorte fa le squadre giuste.",
+        "Mamma mia, le scale del palazzo non le pulisce mai nessuno!",
+        "E le scale del palazzo: a chi tocca questa settimana?",
+        "Ho l'app per voi: «Turni delle scale», l'idea A.",
+        "Scrivete gli appartamenti e vi dico a chi tocca ogni settimana.",
         "Scrivete A nei commenti: si vota fino a mercoledì sera!"
       ]
     },
@@ -69,14 +69,14 @@
       "id": "sketch-B",
       "tipo": "libera",
       "giorno": "martedì",
-      "titolo": "Sketch: i panni dimenticati in lavatrice",
+      "titolo": "Sketch: il telefono sempre in mano",
       "variante": "pov",
       "idea": "B",
       "copione": [
-        "POV: i panni lasciati in lavatrice fino al giorno dopo!",
-        "E la lavatrice: quante volte i panni restano dentro?",
-        "Ho l'app per voi: «Timer della lavatrice», l'idea B.",
-        "Scegliete il lavaggio e vi suono quando è finito.",
+        "POV: tre ore a scorrere video senza accorgermene!",
+        "E il telefono: quante ore ci passate?",
+        "Ho l'app per voi: «Metti giù il telefono», l'idea B.",
+        "Scegliete quanto staccate e vi suono io quando potete riprenderlo.",
         "Scrivete B nei commenti: si vota fino a domani sera!"
       ]
     },
@@ -84,14 +84,14 @@
       "id": "sketch-C",
       "tipo": "libera",
       "giorno": "mercoledì",
-      "titolo": "Sketch: i caffè che non si contano",
+      "titolo": "Sketch: l'antipulci scordato",
       "variante": "storia",
       "idea": "C",
       "copione": [
-        "Mamma mia, alle undici sono già al quarto caffè!",
-        "E il caffè: quanti ne prendete al giorno?",
-        "Ho l'app per voi: «Quanti caffè oggi», l'idea C.",
-        "Toccate ogni caffè e vi faccio vedere la settimana.",
+        "Mamma mia, il gatto si gratta: l'antipulci l'ho scordato!",
+        "E il cane o il gatto: vi ricordate l'antipulci?",
+        "Ho l'app per voi: «Le cure del cane e del gatto», l'idea C.",
+        "Segnate ogni quanto serve e vi avviso io.",
         "Scrivete C nei commenti, oppure A o B: il voto chiude stasera!"
       ]
     },
@@ -102,13 +102,13 @@
       "titolo": "Risultato del voto",
       "vince": "A",
       "copione": [
-        "Ha vinto la A: le squadre si fanno in un secondo!",
+        "Ha vinto la A: nel palazzo si sa a chi tocca!",
         "Uè guagliù, ho contato i voti e avete scelto voi.",
-        "Ha vinto la A: Le squadre del calcetto.",
-        "Scrivete chi gioca e la sorte fa le squadre giuste.",
+        "Ha vinto la A: Turni delle scale.",
+        "Scrivete gli appartamenti e vi dico a chi tocca ogni settimana.",
         "Da oggi ci lavoro, giorno e notte.",
         "Venerdì è sul banco, gratis per tutti.",
-        "In che ruolo giocate? Ditemelo nei commenti!"
+        "Nel vostro palazzo chi si lamenta sempre? Ditemelo nei commenti!"
       ]
     },
     {
@@ -118,13 +118,13 @@
       "titolo": "Risultato del voto",
       "vince": "B",
       "copione": [
-        "Ha vinto la B: i panni non puzzano più!",
+        "Ha vinto la B: il telefono si mette giù!",
         "Uè guagliù, ho contato i voti e avete scelto voi.",
-        "Ha vinto la B: Timer della lavatrice.",
-        "Scegliete il lavaggio e vi suono quando è finito.",
+        "Ha vinto la B: Metti giù il telefono.",
+        "Scegliete quanto staccate e vi suono io quando potete riprenderlo.",
         "Da oggi ci lavoro, giorno e notte.",
         "Venerdì è sul banco, gratis per tutti.",
-        "Voi stendete fuori o dentro? Ditemelo nei commenti!"
+        "Quante ore state sul telefono? Ditemelo nei commenti!"
       ]
     },
     {
@@ -134,13 +134,13 @@
       "titolo": "Risultato del voto",
       "vince": "C",
       "copione": [
-        "Ha vinto la C: i caffè si contano da soli!",
+        "Ha vinto la C: le cure degli animali non si scordano più!",
         "Uè guagliù, ho contato i voti e avete scelto voi.",
-        "Ha vinto la C: Quanti caffè oggi.",
-        "Toccate ogni caffè e vi faccio vedere la settimana.",
+        "Ha vinto la C: Le cure del cane e del gatto.",
+        "Segnate ogni quanto serve e vi avviso io.",
         "Da oggi ci lavoro, giorno e notte.",
         "Venerdì è sul banco, gratis per tutti.",
-        "Quanti caffè prendete voi? Ditemelo nei commenti!"
+        "Avete un cane o un gatto? Ditemelo nei commenti!"
       ]
     },
     {
@@ -164,12 +164,12 @@
       "titolo": "Il regalo è sul banco",
       "vince": "A",
       "copione": [
-        "Le squadre le fa la sorte!",
-        "Scrivete chi gioca stasera.",
-        "Toccate e la sorte fa le squadre.",
-        "Uè guagliù, è il regalo del venerdì: Le squadre del calcetto.",
+        "Le scale hanno i loro turni!",
+        "Scrivete gli appartamenti del palazzo.",
+        "Ogni settimana si sa a chi tocca.",
+        "Uè guagliù, è il regalo del venerdì: Turni delle scale.",
         "Gratis, senza registrazione: link nel profilo.",
-        "Mandatela a chi vuole sempre i più forti!"
+        "Mandatela nel gruppo del palazzo!"
       ]
     },
     {
@@ -179,12 +179,12 @@
       "titolo": "Il regalo è sul banco",
       "vince": "B",
       "copione": [
-        "La lavatrice vi chiama!",
-        "Scegliete quanto dura il lavaggio.",
-        "Vi suono quando è ora di stendere.",
-        "Uè guagliù, è il regalo del venerdì: Timer della lavatrice.",
+        "Il telefono si riposa!",
+        "Scegliete quanto volete staccare.",
+        "Vi suono quando potete riprenderlo.",
+        "Uè guagliù, è il regalo del venerdì: Metti giù il telefono.",
         "Gratis, senza registrazione: link nel profilo.",
-        "Mandatela a chi si scorda i panni in lavatrice!"
+        "Mandatela a chi sta sempre al telefono!"
       ]
     },
     {
@@ -194,12 +194,12 @@
       "titolo": "Il regalo è sul banco",
       "vince": "C",
       "copione": [
-        "I caffè sono contati!",
-        "Toccate più a ogni caffè.",
-        "Vi faccio vedere come va la settimana.",
-        "Uè guagliù, è il regalo del venerdì: Quanti caffè oggi.",
+        "Gli animali di casa sono in ordine!",
+        "Antipulci, vermifugo, bagnetto: dite ogni quanto.",
+        "Vi avviso quando tocca.",
+        "Uè guagliù, è il regalo del venerdì: Le cure del cane e del gatto.",
         "Gratis, senza registrazione: link nel profilo.",
-        "Mandatela a chi vive di caffè!"
+        "Mandatela a chi ha un cane o un gatto!"
       ]
     },
     {
@@ -211,12 +211,12 @@
         "Sabato si smonta: domani cambio piazza!",
         "Uè guagliù, chiudo la tenda e piego il banco.",
         "Arrotolo le lampadine e metto tutto nel carretto.",
-        "Saluto Piazza Medaglie d'Oro: grazie per questa settimana!",
+        "Saluto Piazza Amedeo: grazie per questa settimana!",
         "Dove vado domani? Non ve lo dico ancora.",
         "Domani piazza nuova e tre idee nuove da votare.",
         "Secondo voi dove mi sposto? Scrivetelo nei commenti!"
       ]
     }
   ],
-  "piazza": "Piazza Medaglie d'Oro"
+  "piazza": "Piazza Amedeo"
 }

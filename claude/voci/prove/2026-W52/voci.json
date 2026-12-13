@@ -1,0 +1,639 @@
+{
+ "settimana": "2026-W52",
+ "vivacita": 0.6,
+ "cfg": 0.5,
+ "riferimento": "mako-w43s-1 (prova «vivace» scelta da Sam, 25 ottobre)",
+ "battute": [
+  {
+   "file": "m01.mp3",
+   "testo": "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.746,
+   "sentito": "Tre fastidi di tutti i giorni, tre app, quale vi regalo?",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m02.mp3",
+   "testo": "Uè guagliù, il bancariello si è spostato in Piazza Amedeo!",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.797,
+   "sentito": "Ué, Guayou, il bancariello si è spostato in piazza Medeo.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m03.mp3",
+   "testo": "A: Turni delle scale.",
+   "fonte": "copia",
+   "capito": 0.86,
+   "somiglia": 0.659,
+   "sentito": "Turni delle scale.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m04.mp3",
+   "testo": "B: Metti giù il telefono.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.686,
+   "sentito": "B. Metti giù il telefono.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m05.mp3",
+   "testo": "C: Le cure del cane e del gatto.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.709,
+   "sentito": "C) le cure del cane e del gatto",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m06.mp3",
+   "testo": "Scrivete la lettera nei commenti, fino a mercoledì sera.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.767,
+   "sentito": "Scrivete la lettera nei commenti fino a mercoledì sera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m07.mp3",
+   "testo": "Venerdì la più votata è sul banco, gratis.",
+   "fonte": "copia",
+   "capito": 0.88,
+   "somiglia": 0.818,
+   "sentito": "Venedi la più votata è sul banco, gratis!",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m08.mp3",
+   "testo": "Mamma mia, le scale del palazzo non le pulisce mai nessuno!",
+   "fonte": "copia",
+   "capito": 0.75,
+   "somiglia": 0.807,
+   "sentito": "Mamma mia, le scale del Palazzo non le pulisce pulisce pulisce pulisce pul",
+   "seme": 2,
+   "ripulita": true
+  },
+  {
+   "file": "m09.mp3",
+   "testo": "E le scale del palazzo: a chi tocca questa settimana?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.797,
+   "sentito": "E le scale del Palazzo. A chi tocca questa settimana?",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m10.mp3",
+   "testo": "Ho l'app per voi: «Turni delle scale», l'idea A.",
+   "fonte": "copia",
+   "capito": 0.91,
+   "somiglia": 0.813,
+   "sentito": "Ho l'app per voi, Turmi delle scale, l'idea A.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m11.mp3",
+   "testo": "Scrivete gli appartamenti e vi dico a chi tocca ogni settimana.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.775,
+   "sentito": "Scrivete gli appartamenti e vi dico a chi tocca ogni settimana.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m12.mp3",
+   "testo": "Scrivete A nei commenti: si vota fino a mercoledì sera!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.744,
+   "sentito": "Scrivete a nei commenti, si vota fino a mercoledì sera.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m13.mp3",
+   "testo": "POV: tre ore a scorrere video senza accorgermene!",
+   "fonte": "copia",
+   "capito": 0.88,
+   "somiglia": 0.765,
+   "sentito": "Pov, tre ore a scorrere video senza accoggermene.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m14.mp3",
+   "testo": "E il telefono: quante ore ci passate?",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.823,
+   "sentito": "E il telefono, quante ore ci passate?",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m15.mp3",
+   "testo": "Ho l'app per voi: «Metti giù il telefono», l'idea B.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.772,
+   "sentito": "Ho l'app per voi, metti giù il telefono, l'idea B.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m16.mp3",
+   "testo": "Scegliete quanto staccate e vi suono io quando potete riprenderlo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.774,
+   "sentito": "Scegliete quanto staccate e vi suono io quando potete riprenderlo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m17.mp3",
+   "testo": "Scrivete B nei commenti: si vota fino a domani sera!",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.777,
+   "sentito": "Scrivete bene i commenti, si vota fino a domani sera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m18.mp3",
+   "testo": "Mamma mia, il gatto si gratta: l'antipulci l'ho scordato!",
+   "fonte": "copia",
+   "capito": 0.86,
+   "somiglia": 0.819,
+   "sentito": "Mamma mia, il gatto si gratta, l'antipulci lo scordato.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m19.mp3",
+   "testo": "E il cane o il gatto: vi ricordate l'antipulci?",
+   "fonte": "copia",
+   "capito": 0.9,
+   "somiglia": 0.721,
+   "sentito": "E il cane o il gatto vi ricordate l'antipuici?",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m20.mp3",
+   "testo": "Ho l'app per voi: «Le cure del cane e del gatto», l'idea C.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.792,
+   "sentito": "Ho l'app per voi, le cure del cane e del gatto, l'idea C.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m21.mp3",
+   "testo": "Segnate ogni quanto serve e vi avviso io.",
+   "fonte": "copia",
+   "capito": 0.88,
+   "somiglia": 0.762,
+   "sentito": "Segnate ogni quanto serve e vi abbiso io.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m22.mp3",
+   "testo": "Scrivete C nei commenti, oppure A o B: il voto chiude stasera!",
+   "fonte": "copia",
+   "capito": 0.87,
+   "somiglia": 0.787,
+   "sentito": "Scriveteci nei commenti oppure a O B il voto chiude stasera.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m23.mp3",
+   "testo": "Ha vinto la A: nel palazzo si sa a chi tocca!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.774,
+   "sentito": "Ha vinto la A, nel palazzo si sa a chi tocca.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m24.mp3",
+   "testo": "Uè guagliù, ho contato i voti e avete scelto voi.",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.721,
+   "sentito": "Qua, Guayou, ho contato i voti e avete scelto voi.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m25.mp3",
+   "testo": "Ha vinto la A: Turni delle scale.",
+   "fonte": "copia",
+   "capito": 0.77,
+   "somiglia": 0.777,
+   "sentito": "ha vinto la turmi delle scale",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m26.mp3",
+   "testo": "Da oggi ci lavoro, giorno e notte.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.762,
+   "sentito": "Da oggi ci lavoro giorno e notte.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m27.mp3",
+   "testo": "Venerdì è sul banco, gratis per tutti.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.693,
+   "sentito": "Venerdì è sul banco, gratis per tutti!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m28.mp3",
+   "testo": "Nel vostro palazzo chi si lamenta sempre? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.795,
+   "sentito": "Nel vostro palazzo chi si lamenta sempre, ditemelo nei commenti.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m29.mp3",
+   "testo": "Ha vinto la B: il telefono si mette giù!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.764,
+   "sentito": "Ha vinto la B, il telefono si mette giù.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m30.mp3",
+   "testo": "Ha vinto la B: Metti giù il telefono.",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.773,
+   "sentito": "Avvinto la B, metti giù il telefono.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m31.mp3",
+   "testo": "Quante ore state sul telefono? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 0.82,
+   "somiglia": 0.738,
+   "sentito": "Quante ore state sul telefono? Dite meno nei commenti.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m32.mp3",
+   "testo": "Ha vinto la C: le cure degli animali non si scordano più!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.787,
+   "sentito": "Ha vinto la C, le cure degli animali non si scordano più.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m33.mp3",
+   "testo": "Ha vinto la C: Le cure del cane e del gatto.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.801,
+   "sentito": "Ha vinto la C, le cure del cane e del gatto.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m34.mp3",
+   "testo": "Avete un cane o un gatto? Ditemelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.757,
+   "sentito": "Avete un cane o un gatto? Ditemelo nei commenti!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m35.mp3",
+   "testo": "Zero voti: questa volta niente app.",
+   "fonte": "copia",
+   "capito": 0.83,
+   "somiglia": 0.748,
+   "sentito": "Zero voti, questa volta niente appina.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m36.mp3",
+   "testo": "Uè guagliù, ho letto tutti i commenti.",
+   "fonte": "copia",
+   "capito": 0.71,
+   "somiglia": 0.755,
+   "sentito": "Weh, guaiù! Ho letto tutti i commenti!",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m37.mp3",
+   "testo": "Ma nessuno ha scritto A, B o C.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.706,
+   "sentito": "Ma nessuno ha scritto A, B o C.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m38.mp3",
+   "testo": "Mi dispiace: venerdì niente regalo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.784,
+   "sentito": "Mi dispiace venerdì niente regalo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m39.mp3",
+   "testo": "Domenica torno con tre idee nuove.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.753,
+   "sentito": "Domenica torno con tre idee nuove.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m40.mp3",
+   "testo": "Basta una lettera nei commenti e decidete voi!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.786,
+   "sentito": "Basta una lettera nei commenti e decidete voi!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m41.mp3",
+   "testo": "Le scale hanno i loro turni!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.777,
+   "sentito": "Le scale hanno i loro turni.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m42.mp3",
+   "testo": "Scrivete gli appartamenti del palazzo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.769,
+   "sentito": "Scrivete gli appartamenti del Palazzo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m43.mp3",
+   "testo": "Ogni settimana si sa a chi tocca.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.768,
+   "sentito": "ogni settimana si sa a chi tocca.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m44.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Turni delle scale.",
+   "fonte": "copia",
+   "capito": 0.8,
+   "somiglia": 0.757,
+   "sentito": "We, Guayou, è il regalo del venerdì, turni delle scale.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m45.mp3",
+   "testo": "Gratis, senza registrazione: link nel profilo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.814,
+   "sentito": "Gratis, senza registrazione, link nel profilo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m46.mp3",
+   "testo": "Mandatela nel gruppo del palazzo!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.812,
+   "sentito": "Mandatela nel gruppo del Palazzo.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m47.mp3",
+   "testo": "Il telefono si riposa!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.766,
+   "sentito": "Il telefono si riposa.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m48.mp3",
+   "testo": "Scegliete quanto volete staccare.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.715,
+   "sentito": "Scegliete quanto volete staccare.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m49.mp3",
+   "testo": "Vi suono quando potete riprenderlo.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.718,
+   "sentito": "Vi suono quando potete riprenderlo.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m50.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Metti giù il telefono.",
+   "fonte": "copia",
+   "capito": 0.82,
+   "somiglia": 0.796,
+   "sentito": "Qua, Guayou, è il regalo del venerdì, metti giù il telefono.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m51.mp3",
+   "testo": "Mandatela a chi sta sempre al telefono!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.758,
+   "sentito": "Mandatela a chi sta sempre al telefono.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m52.mp3",
+   "testo": "Gli animali di casa sono in ordine!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.732,
+   "sentito": "Gli animali di casa sono in ordine.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m53.mp3",
+   "testo": "Antipulci, vermifugo, bagnetto: dite ogni quanto.",
+   "fonte": "copia",
+   "capito": 0.83,
+   "somiglia": 0.738,
+   "sentito": "Antipulci, vermifugo, bagnetto, dide ogni quanto.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m54.mp3",
+   "testo": "Vi avviso quando tocca.",
+   "fonte": "copia",
+   "capito": 0.75,
+   "somiglia": 0.698,
+   "sentito": "di avviso quando tocca.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m55.mp3",
+   "testo": "Uè guagliù, è il regalo del venerdì: Le cure del cane e del gatto.",
+   "fonte": "copia",
+   "capito": 0.86,
+   "somiglia": 0.774,
+   "sentito": "Qua, Guayou, è il regalo del venerdì, le cure del cane e del gatto.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m56.mp3",
+   "testo": "Mandatela a chi ha un cane o un gatto!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.726,
+   "sentito": "Mandatela a chi ha un cane o un gatto.",
+   "seme": 2,
+   "ripulita": true
+  },
+  {
+   "file": "m57.mp3",
+   "testo": "Sabato si smonta: domani cambio piazza!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.8,
+   "sentito": "Sabato si smonta, domani cambio piazza.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m58.mp3",
+   "testo": "Uè guagliù, chiudo la tenda e piego il banco.",
+   "fonte": "copia",
+   "capito": 0.78,
+   "somiglia": 0.769,
+   "sentito": "Weh, Guayu, chiudo la tenda e piego il banco.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m59.mp3",
+   "testo": "Arrotolo le lampadine e metto tutto nel carretto.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.723,
+   "sentito": "Arrotolo le lampadine e metto tutto nel carretto.",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m60.mp3",
+   "testo": "Saluto Piazza Amedeo: grazie per questa settimana!",
+   "fonte": "copia",
+   "capito": 0.86,
+   "somiglia": 0.765,
+   "sentito": "Saluto Piazza Medeo! Grazie per questa settimana!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m61.mp3",
+   "testo": "Dove vado domani? Non ve lo dico ancora.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.794,
+   "sentito": "Dove vado domani? Non ve lo dico ancora!",
+   "seme": 1,
+   "ripulita": true
+  },
+  {
+   "file": "m62.mp3",
+   "testo": "Domani piazza nuova e tre idee nuove da votare.",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.787,
+   "sentito": "Domani, piazza nuova e tre idee nuove da votare.",
+   "seme": 0,
+   "ripulita": true
+  },
+  {
+   "file": "m63.mp3",
+   "testo": "Secondo voi dove mi sposto? Scrivetelo nei commenti!",
+   "fonte": "copia",
+   "capito": 1.0,
+   "somiglia": 0.751,
+   "sentito": "Secondo voi dove mi sposto, scrivetelo nei commenti.",
+   "seme": 1,
+   "ripulita": true
+  }
+ ],
+ "ultimo": 63
+}

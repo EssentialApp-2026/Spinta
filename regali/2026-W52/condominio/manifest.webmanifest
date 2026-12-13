@@ -1,0 +1,25 @@
+{
+  "name": "Turni delle scale · Gennarino",
+  "short_name": "Scale",
+  "description": "Scrivi gli appartamenti o le famiglie: ogni settimana ti dico a chi tocca pulire le scale e portare fuori i bidoni. Il turno lo mandi nel gruppo del palazzo.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf3e2",
+  "theme_color": "#171a33",
+  "icons": [
+    {
+      "src": "icona-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icona-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

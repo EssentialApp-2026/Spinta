@@ -292,6 +292,37 @@
     "mercoledì: Sketch: i caffè che non si contano",
     "sabato: Si smonta la bancarella"
    ]
+  },
+  {
+   "settimana": "2026-W52",
+   "idee": {
+    "A": "Turni delle scale",
+    "B": "Metti giù il telefono",
+    "C": "Le cure del cane e del gatto"
+   },
+   "piazza": "Piazza Amedeo",
+   "fatto_da": "automatico/settimana.py",
+   "hook": [
+    "Tre fastidi di tutti i giorni, tre app: quale vi regalo?",
+    "Mamma mia, le scale del palazzo non le pulisce mai nessuno!",
+    "POV: tre ore a scorrere video senza accorgermene!",
+    "Mamma mia, il gatto si gratta: l'antipulci l'ho scordato!",
+    "Ha vinto la A: nel palazzo si sa a chi tocca!",
+    "Ha vinto la B: il telefono si mette giù!",
+    "Ha vinto la C: le cure degli animali non si scordano più!",
+    "Zero voti: questa volta niente app.",
+    "Le scale hanno i loro turni!",
+    "Il telefono si riposa!",
+    "Gli animali di casa sono in ordine!",
+    "Sabato si smonta: domani cambio piazza!"
+   ],
+   "parti": [
+    "domenica: Piazza nuova, tre idee nuove",
+    "lunedì: Sketch: le scale del palazzo",
+    "martedì: Sketch: il telefono sempre in mano",
+    "mercoledì: Sketch: l'antipulci scordato",
+    "sabato: Si smonta la bancarella"
+   ]
   }
  ]
 }

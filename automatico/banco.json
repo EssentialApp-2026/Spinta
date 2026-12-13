@@ -343,6 +343,55 @@
    ],
    "conteggio": "2026-12-10T21:26+01:00",
    "vince": "nessuno"
+  },
+  {
+   "settimana": "2026-W52",
+   "dal": "2026-12-20T00:00:00+01:00",
+   "chiude": "2026-12-23T23:59:00+01:00",
+   "uscita": "2026-12-25T19:00:00+01:00",
+   "piazza": "Piazza Amedeo",
+   "regali": {
+    "A": {
+     "id": "condominio",
+     "nome": "Turni delle scale",
+     "emoji": "🏢",
+     "descrizione": "Scrivi gli appartamenti o le famiglie: ogni settimana ti dico a chi tocca pulire le scale e portare fuori i bidoni. Il turno lo mandi nel gruppo del palazzo.",
+     "link": "../Spinta/regali/2026-W52/condominio/"
+    },
+    "B": {
+     "id": "pausa-telefono",
+     "nome": "Metti giù il telefono",
+     "emoji": "📵",
+     "descrizione": "Scegli quanto vuoi staccare dal telefono, lo metti giù e ti suono quando puoi riprenderlo. Funziona anche senza internet.",
+     "link": "../Spinta/regali/2026-W52/pausa-telefono/"
+    },
+    "C": {
+     "id": "cure-animali",
+     "nome": "Le cure del cane e del gatto",
+     "emoji": "🐾",
+     "descrizione": "Antipulci, vermifugo, bagnetto, unghie: segni ogni quanto si fanno e ti dico cosa tocca, col promemoria nel calendario. Chiedi sempre al veterinario i tempi giusti.",
+     "link": "../Spinta/regali/2026-W52/cure-animali/"
+    }
+   },
+   "opzioni": [
+    {
+     "lettera": "A",
+     "idea": "Turni delle scale",
+     "voti": 0
+    },
+    {
+     "lettera": "B",
+     "idea": "Metti giù il telefono",
+     "voti": 0
+    },
+    {
+     "lettera": "C",
+     "idea": "Le cure del cane e del gatto",
+     "voti": 0
+    }
+   ],
+   "conteggio": "",
+   "vince": ""
   }
  ]
 }
