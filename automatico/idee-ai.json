@@ -129,6 +129,62 @@
     },
     "piede": "Gratis, senza registrazione e senza pubblicità. Tutto resta solo sul tuo telefono e funziona anche senza internet."
    }
+  },
+  {
+   "nome": "Ricordi di parcheggio",
+   "emoji": "🅿️",
+   "telefono": "Parcheggio",
+   "problema": "dimenticare dove hai parcheggiato",
+   "storia": "Mamma mia, giro, giro e non trovo più la macchina! Che imbarazzo!",
+   "domandaE": "E voi: vi è mai capitato di dimenticare dove avete parcheggiato?",
+   "vince": "la macchina si trova subito!",
+   "cosa": "Basta un tocco e vi mostra dove avete lasciato la macchina con nome e indirizzo.",
+   "domanda": "Qual è il posto più strano dove avete parcheggiato? Ditemelo nei commenti!",
+   "regalo": "il parcheggio non è più un problema!",
+   "righe": [
+    "Toccate l'icona quando parcheggiate.",
+    "Quando tornate, vi mostra subito dove l'avete lasciata."
+   ],
+   "manda": "Mandatela a chi si perde sempre al parcheggio!",
+   "descrizione": "Salva la posizione dove parcheggi: un tocco e ti mostra l'indirizzo e il nome del posto. Così non giri a vuoto, soprattutto a Napoli! Funziona anche senza internet.",
+   "id": "ricordi-di-parcheggio",
+   "fatto_da": "ai",
+   "modello": "lmstudio-community/gemma-3-12b-it-GGUF",
+   "voto_ai": 9.0,
+   "scritta": "2026-12-14",
+   "app": {
+    "nome": "Ricordi di parcheggio",
+    "breve": "Parcheggio",
+    "emoji": "🅿️",
+    "tipo": "registro",
+    "slogan": "Trova la tua auto subito. Un regalo di Gennarino.",
+    "descrizione": "Salva la posizione dove parcheggi: un tocco e ti mostra l'indirizzo e il nome del posto. Così non giri a vuoto, soprattutto a Napoli! Funziona anche senza internet.",
+    "chiave": "ricordi-di-parcheggio-v1",
+    "opzioni": {
+     "versi": [
+      [
+       "Parcheggio salvato",
+       "Aggiungi un nome"
+      ]
+     ],
+     "soldi": false,
+     "etichetta": "Ricordi di parcheggio",
+     "placeholder": "Esempio: Parcheggio vicino al supermercato",
+     "etichettaData": "Non applicabile",
+     "bottone": "Salva posizione",
+     "titoloForm": "Salva la tua posizione",
+     "titoloLista": "I tuoi parcheggi",
+     "filtroAperti": "Tutti",
+     "filtroChiusi": "Nessuno",
+     "chiudi": "Posizione salvata!",
+     "chiusoIl": "Salvata il",
+     "scritto": "Posizione salvata correttamente.",
+     "vuoto": "Nessun parcheggio salvato.",
+     "erroreCosa": "Dai un nome al parcheggio.",
+     "whatsapp": false
+    },
+    "piede": "Gratis, senza registrazione e senza pubblicità. Tutto resta solo sul tuo telefono e funziona anche senza internet."
+   }
   }
  ]
 }
