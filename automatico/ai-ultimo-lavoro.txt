@@ -1,91 +1,90 @@
-idee nuove in scorta: 2 (soglia 9)
+idee nuove in scorta: 3 (soglia 9)
 modello lmstudio-community/gemma-3-12b-it-GGUF gemma-3-12b-it-Q4_K_M.gguf
-modello pronto: lmstudio-community/gemma-3-12b-it-GGUF (169s)
+modello pronto: lmstudio-community/gemma-3-12b-it-GGUF (69s)
 
 == giro 1: penso a idee nuove
-  (303s, 1443+760 token, lettura 13.0 t/s, scrittura 3.9 t/s)
+  (427s, 1460+770 token, lettura 9.4 t/s, scrittura 2.8 t/s)
   scarto Scadenze della revisione · scadenze · dimenticare la revisione (come «Documenti in scadenza»)
-  ok     Timer per l'impasto · timer · impasto che non lievita 
-  ok     Turni della pulizia · turni · chi pulisce cosa 
-  scarto Lista della spesa settimanale · lista · dimenticare qualcosa al supermercato (come «lista della spesa a voce»)
-  scarto Registro dei prestiti · registro · chi deve cosa (come «quaderno dei prestiti»)
-  scarto Ricorrenze cambio filtro · ricorrenze · filtro del condizionatore sporco (nome telegrafico)
-  scarto Segnapunti delle carte · segnapunti · perdere il conto a carte (come «Segnapunti della scopa»)
-  ok     Sorteggio delle faccende · sorteggio · chi fa cosa in casa 
-  scarto Calendario delle visite · calendario · dimenticare appuntamenti (tema vietato)
-  scarto Contatore dei bicchieri · contatore · bere troppo caffè (come «Quanti caffè oggi»)
-  scarto Scadenze del tagliando · scadenze · dimenticare il tagliando (come «Documenti in scadenza»)
-  scarto Timer per la cottura · timer · cibo bruciato (come «Timer per la pizza»)
-  (157s, 1464+190 token, lettura 13.4 t/s, scrittura 4.0 t/s)
-  giudizio Timer per l'impasto: utile 8 chiara 9 nuova 6 adatta 10 tipo 9 → 8.3 (scartata)
-  giudizio Turni della pulizia: utile 7 chiara 8 nuova 4 adatta 10 tipo 8 → 7.3 (scartata)
-  giudizio Sorteggio delle faccende: utile 6 chiara 7 nuova 5 adatta 10 tipo 7 → 6.8 (scartata)
+  scarto Timer per il risotto · timer · il risotto troppo o poco cotto (come «L'uovo sodo perfetto»)
+  ok     Turni delle pulizie invernali · turni · chi pulisce la neve 
+  scarto Lista della spesa settimanale · lista · dimenticare ingredienti (come «lista della spesa a voce»)
+  scarto Registro dei prestiti · registro · chi mi deve cosa (come «quaderno dei prestiti»)
+  scarto Ricorrenze cambio filtro aria · ricorrenze · filtro aria sporco (nome telegrafico)
+  scarto Segnapunti delle partite a carte · segnapunti · contare i punti (come «Segnapunti della scopa»)
+  ok     Sorteggio delle pulizie del bagno · sorteggio · chi pulisce il bagno 
+  ok     Calendario dei trasporti pubblici · calendario · perdere l'autobus 
+  scarto Contatore bicchieri d'acqua · contatore · non bere abbastanza (nome telegrafico)
+  scarto Scadenze dei documenti scolastici · scadenze · dimenticare scadenze scuola (come «Documenti in scadenza»)
+  scarto Timer per la cottura della zuppa · timer · la zuppa troppo cotta (come «L'uovo sodo perfetto»)
+  (222s, 1487+190 token, lettura 9.4 t/s, scrittura 2.9 t/s)
+  giudizio Turni delle pulizie invernali: utile 7 chiara 9 nuova 6 adatta 10 tipo 8 → 7.8 (scartata)
+  giudizio Sorteggio delle pulizie del bagno: utile 6 chiara 9 nuova 5 adatta 10 tipo 7 → 7.2 (scartata)
+  giudizio Calendario dei trasporti pubblici: utile 8 chiara 8 nuova 7 adatta 10 tipo 6 → 7.8 (scartata)
 
 == giro 2: penso a idee nuove
-  (210s, 1443+831 token, lettura 4.9 t/s, scrittura 4.0 t/s)
-  ok     Ricordi di parcheggio · registro · dimenticare dove hai lasciato la macchina 
-  ok     Turni dei nonni · turni · organizzare i turni con i nonni per i bambini 
-  scarto Lista della spesa vocale · lista · dimenticare qualcosa alla spesa (come «lista della spesa a voce»)
-  scarto Scadenze dei farmaci · scadenze · dimenticare la scadenza dei farmaci (come «Documenti in scadenza»)
-  scarto Timer per il risotto · timer · rischiare un risotto troppo o poco cotto (come «L'uovo sodo perfetto»)
-  scarto Registro dei prestiti · registro · dimenticare chi ti deve cosa (come «Ricordi di parcheggio»)
-  ok     Ricorrenze della manutenzione · ricorrenze · dimenticare la manutenzione della casa 
-  scarto Contatore bicchieri d'acqua · contatore · bere poca acqua durante il giorno (nome telegrafico)
-  ok     Calendario delle visite mediche · calendario · dimenticare le visite mediche 
-  ok     Sorteggio dei regali di compleanno · sorteggio · dimenticare il regalo per qualcuno 
-  scarto Turni della lavapiatti · turni · litigare per chi lava i piatti (come «Turni di casa»)
-  scarto Scadenze della revisione · scadenze · dimenticare la revisione della macchina (come «Documenti in scadenza»)
-  (126s, 1560+305 token, lettura 12.5 t/s, scrittura 4.0 t/s)
-  giudizio Ricordi di parcheggio: utile 9 chiara 10 nuova 7 adatta 10 tipo 9 → 9.0
-  giudizio Turni dei nonni: utile 8 chiara 9 nuova 6 adatta 10 tipo 8 → 8.2 (scartata)
-  giudizio Ricorrenze della manutenzione: utile 7 chiara 8 nuova 5 adatta 10 tipo 7 → 7.3 (scartata)
-  giudizio Calendario delle visite mediche: utile 6 chiara 7 nuova 4 adatta 10 tipo 6 → 6.5 (scartata)
-  giudizio Sorteggio dei regali di compleanno: utile 8 chiara 9 nuova 6 adatta 10 tipo 8 → 8.2 (scartata)
-
--- scrivo «Ricordi di parcheggio» (registro)
-  (199s, 1571+312 token, lettura 13.1 t/s, scrittura 3.9 t/s)
-  (97s, 460+270 token, lettura 13.3 t/s, scrittura 4.3 t/s)
-  prova dell'app nel browser: ok
-  TENUTA: Ricordi di parcheggio · registro · voto 9.0
+  (284s, 1460+813 token, lettura 3.5 t/s, scrittura 2.9 t/s)
+  ok     Ricordi delle multe · scadenze · dimenticare le multe 
+  scarto Timer per il risotto · timer · il risotto troppo scotto (come «L'uovo sodo perfetto»)
+  ok     Turni del posacenere · turni · chi svuota il posacenere 
+  scarto Lista delle cose da fare al meccanico · lista · dimenticare i controlli all'auto (nome lungo)
+  scarto Registro dei libri presi in prestito · registro · perdere i libri prestati (come «quaderno dei prestiti»)
+  scarto Ricorrenze cambio gomme invernali · ricorrenze · dimenticare il cambio gomme (nome telegrafico)
+  scarto Segnapunti della partita a carte · segnapunti · perdere il conto dei punti (come «Segnapunti della scopa»)
+  ok     Sorteggio del regalo per la zia · sorteggio · indovinare il regalo giusto 
+  ok     Calendario dei sopralluoghi · calendario · confondere gli appuntamenti 
+  scarto Contatore bicchieri d'acqua al bar · contatore · perdere la cognizione dei caffè bevuti (come «Quanta acqua ho bevuto»)
+  scarto Turni per pulire il cane · turni · chi si occupa del cane (come «Turni del cane»)
+  ok     Registro dei danni al telefono · registro · tenere traccia dei danni al cellulare 
+  (169s, 1563+303 token, lettura 9.1 t/s, scrittura 2.9 t/s)
+  giudizio Ricordi delle multe: utile 7 chiara 9 nuova 6 adatta 10 tipo 8 → 7.8 (scartata)
+  giudizio Turni del posacenere: utile 3 chiara 8 nuova 4 adatta 9 tipo 7 → 5.7 (scartata)
+  giudizio Sorteggio del regalo per la zia: utile 6 chiara 8 nuova 5 adatta 10 tipo 6 → 6.8 (scartata)
+  giudizio Calendario dei sopralluoghi: utile 5 chiara 7 nuova 3 adatta 10 tipo 6 → 6.0 (scartata)
+  giudizio Registro dei danni al telefono: utile 4 chiara 7 nuova 2 adatta 10 tipo 7 → 5.7 (scartata)
 
 == giro 3: penso a idee nuove
-  (272s, 1460+921 token, lettura 12.8 t/s, scrittura 4.0 t/s)
-  scarto Scadenze della revisione · scadenze · dimenticare la revisione (come «Documenti in scadenza»)
-  scarto Turni per i regali · turni · chi compra cosa ai parenti (come «La lista dei regali di Natale»)
-  scarto Lista della spesa vocale · lista · dimenticare qualcosa al supermercato (come «lista della spesa a voce»)
-  scarto Registro dei prestiti · registro · chi mi deve cosa (come «quaderno dei prestiti»)
-  scarto Ricorrenze pulizia filtro · ricorrenze · filtro condizionatore sporco (nome telegrafico)
-  scarto Segnapunti dei giochi · segnapunti · perdere i conti a carte (come «Segnapunti della scopa»)
-  ok     Sorteggio delle pulizie · sorteggio · chi fa le pulizie a casa 
-  ok     Calendario dei trasporti · calendario · organizzazione dei mezzi 
-  scarto Contatore caffè al giorno · contatore · troppo caffè (come «Chi paga il caffè»)
-  scarto Timer per la pasta · timer · pasta scotta (come «timer per la pasta»)
-  scarto Scadenze bollo auto · scadenze · bollo auto dimenticato (nome telegrafico)
-  scarto Registro dei regali fatti · registro · ricordare a chi ho fatto cosa (come «La lista dei regali di Natale»)
-  (67s, 1460+133 token, lettura 12.6 t/s, scrittura 3.9 t/s)
-  giudizio Sorteggio delle pulizie: utile 7 chiara 9 nuova 6 adatta 10 tipo 8 → 7.8 (scartata)
-  giudizio Calendario dei trasporti: utile 6 chiara 8 nuova 4 adatta 10 tipo 7 → 6.8 (scartata)
+  (280s, 1460+818 token, lettura 3.4 t/s, scrittura 2.9 t/s)
+  ok     Ricorda le multe · scadenze · dimenticare la multa 
+  scarto Tempo per la pasta · timer · la pasta scotta (come «timer per la pasta»)
+  ok     Turni delle pulizie · turni · chi pulisce? 
+  scarto Lista della spesa settimanale · lista · dimenticare qualcosa al supermercato (come «lista della spesa a voce»)
+  ok     Chi mi deve i soldi · registro · chi deve cosa 
+  scarto Ogni quanto cambio la batteria · ricorrenze · dimenticare la manutenzione (come «Cambia lo spazzolino»)
+  ok     Chi fa la guardia · sorteggio · chi vigila? 
+  ok     Calendario dei gite · calendario · confondere le uscite 
+  ok     Quanti bicchieri di latte · contatore · bere troppo o troppo poco 
+  scarto Turni del regalo · turni · chi compra cosa (come «La lista dei regali di Natale»)
+  scarto Timer per il riscaldamento · timer · riscaldamento troppo forte (come «L'uovo sodo perfetto»)
+  scarto Registro dei prestiti libri · registro · dimenticare chi ha cosa (come «Ricordi di parcheggio»)
+  (183s, 1600+360 token, lettura 9.1 t/s, scrittura 3.0 t/s)
+  giudizio Ricorda le multe: utile 7 chiara 9 nuova 6 adatta 10 tipo 8 → 7.8 (scartata)
+  giudizio Turni delle pulizie: utile 8 chiara 8 nuova 5 adatta 10 tipo 7 → 7.7 (scartata)
+  giudizio Chi mi deve i soldi: utile 6 chiara 7 nuova 4 adatta 9 tipo 6 → 6.3 (scartata)
+  giudizio Chi fa la guardia: utile 5 chiara 7 nuova 6 adatta 10 tipo 6 → 6.5 (scartata)
+  giudizio Calendario dei gite: utile 7 chiara 8 nuova 6 adatta 10 tipo 7 → 7.5 (scartata)
+  giudizio Quanti bicchieri di latte: utile 6 chiara 8 nuova 4 adatta 10 tipo 6 → 6.7 (scartata)
 
 == giro 4: penso a idee nuove
-  (205s, 1460+794 token, lettura 4.1 t/s, scrittura 3.9 t/s)
-  scarto Scadenze del tagliando · scadenze · dimenticare il tagliando della macchina (come «Documenti in scadenza»)
-  scarto Timer della pentola a pressione · timer · bruciare la pentola a pressione (tema vietato)
-  scarto Turni della nonna · turni · chi porta la nonna al medico (come «Turni del barbecue»)
-  scarto Lista della spesa settimanale · lista · dimenticare qualcosa al supermercato (come «lista della spesa a voce»)
-  scarto Registro dei prestiti · registro · dimenticare chi mi ha prestato cosa (come «Ricordi di parcheggio»)
-  ok     Ricorrenze della visita dal dentista · ricorrenze · dimenticare la visita dal dentista 
-  scarto Segnapunti delle partite a carte · segnapunti · perdere il conto dei punti a carte (come «Segnapunti della scopa»)
-  ok     Sorteggio della cena · sorteggio · decidere chi cucina 
-  ok     Calendario dei corsi serali · calendario · confondere gli orari dei corsi 
-  ok     Contatore dei bicchieri di latte · contatore · non bere abbastanza latte 
-  ok     Timer per la stiratura · timer · dimenticare la maglietta sul ferro 
-  scarto Registro delle cose da riparare · registro · dimenticare le cose da aggiustare in casa (come «Ricordi di parcheggio»)
-  (119s, 1537+303 token, lettura 12.3 t/s, scrittura 3.9 t/s)
-  giudizio Ricorrenze della visita dal dentista: utile 7 chiara 9 nuova 6 adatta 10 tipo 7 → 7.7 (scartata)
-  giudizio Sorteggio della cena: utile 8 chiara 9 nuova 5 adatta 10 tipo 8 → 8.0 (scartata)
-  giudizio Calendario dei corsi serali: utile 6 chiara 8 nuova 4 adatta 10 tipo 6 → 6.7 (scartata)
-  giudizio Contatore dei bicchieri di latte: utile 5 chiara 7 nuova 3 adatta 9 tipo 5 → 5.7 (scartata)
-  giudizio Timer per la stiratura: utile 8 chiara 9 nuova 6 adatta 10 tipo 7 → 8.0 (scartata)
+  (263s, 1460+773 token, lettura 3.5 t/s, scrittura 3.0 t/s)
+  scarto Ricordi dei farmaci · ricorrenze · dimenticare le medicine (tema vietato)
+  ok     Turni del presepe · turni · chi sistema il presepe 
+  ok     Lista dei regali di compleanno · lista · dimenticare un regalo 
+  scarto Scadenze tasse auto · scadenze · bollo auto scaduto (nome telegrafico)
+  ok     Timer del risotto · timer · risotto scotto 
+  scarto Registro dei prestiti · registro · chi mi deve cosa (come «quaderno dei prestiti»)
+  scarto Ricordi dei sopralluoghi · registro · dimenticare appuntamenti con i tecnici (come «Ricordi di parcheggio»)
+  ok     Turni delle pulizie invernali · turni · chi pulisce la neve 
+  ok     Contatore delle chiamate · contatore · troppe telefonate 
+  scarto Promemoria controllo pneumatici · ricorrenze · pneumatici consumati (nome telegrafico)
+  scarto Segnapunti delle partite a carte · segnapunti · perdere il conto dei punti (come «Segnapunti della scopa»)
+  ok     Calendario dei corsi · calendario · dimenticare le lezioni 
+  (175s, 1569+360 token, lettura 9.2 t/s, scrittura 3.0 t/s)
+  giudizio Turni del presepe: utile 7 chiara 9 nuova 6 adatta 10 tipo 8 → 7.8 (scartata)
+  giudizio Lista dei regali di compleanno: utile 8 chiara 9 nuova 5 adatta 10 tipo 7 → 7.8 (scartata)
+  giudizio Timer del risotto: utile 6 chiara 9 nuova 7 adatta 10 tipo 8 → 7.7 (scartata)
+  giudizio Turni delle pulizie invernali: utile 5 chiara 8 nuova 4 adatta 10 tipo 8 → 6.7 (scartata)
+  giudizio Contatore delle chiamate: utile 4 chiara 7 nuova 6 adatta 9 tipo 7 → 6.2 (scartata)
+  giudizio Calendario dei corsi: utile 7 chiara 8 nuova 6 adatta 10 tipo 8 → 7.7 (scartata)
 
-idee tenute: 1 su 10 · scartate dopo la scrittura: 0 · 32 minuti
-salvate in /home/runner/work/Spinta/Spinta/automatico/idee-ai.json
+idee tenute: 0 su 9 · scartate dopo la scrittura: 0 · 35 minuti
+questa volta nessuna idea abbastanza buona: si riprova la settimana prossima
